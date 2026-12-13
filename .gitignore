@@ -1,0 +1,17 @@
+# DevMode and the SDK
+Packages/
+_PackageInt/
+_PublishingGroupInt/
+PackagesMetadata/
+PublishingGroupsMetadata/
+*.user
+*.bak
+*.tmp
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+*.py[cod]
+LOD report.json

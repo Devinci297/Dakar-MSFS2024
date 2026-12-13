@@ -21,3 +21,33 @@ Requires MSFS 2024 version 1.9.36 or later. The match playback and commentary ar
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). See [credits and third-party notices](CREDITS.txt). No separate redistribution rights are granted for the broadcast or commentary.
 
+
+## Working with the SDK project
+
+The [published scenery](https://www.devinci-design.com/products/dakar-african-renaissance-monument-msfs2024) uses the verified **1.17.0** package. The `v1.17.0` tag documents that download. The SDK project on `main` tracks **1.17.1** development, including changes to the bridge. Those changes still need a simulator build and flight check.
+
+Install Git LFS before cloning. The match uses 95 texture sheets stored in LFS.
+
+```powershell
+git lfs install
+git clone https://github.com/Devinci297/Dakar-MSFS2024.git
+cd Dakar-MSFS2024
+git lfs pull
+git lfs fsck
+```
+
+In the MSFS 2024 DevMode Project Editor, open [Dakar.xml](MSFS/Dakar2024/Dakar.xml) and build the package. The compiled folder will be under `MSFS/Dakar2024/Packages`. Keep only one active copy of the scenery when testing.
+
+The repository contains the SDK inputs, including the exported models, textures, placements and match assets. The original modeling workspace, source video, caches and compiled packages are excluded.
+
+### Offline checks
+
+With Python 3.11 or later, run these commands from the repository root. The checks inspect the exported geometry, LODs, lights, textures and visitor placements without starting the simulator.
+
+```powershell
+python -m pip install numpy Pillow
+python MSFS/validate.py
+python MSFS/check_visitors.py
+```
+
+See the [passenger placement guide](MSFS/Dakar-Passengers.md) for the container IDs, altitude conventions and in-simulator checks.
