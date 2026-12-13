@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{44b5b909-4bda-50f8-a83a-0132d8b48689}" version="1.1">
+  <LODS>
+    <LOD minSize="65" ModelFile="CapVert_LOD0.gltf" />
+    <LOD minSize="36" ModelFile="CapVert_LOD1.gltf" />
+    <LOD minSize="18" ModelFile="CapVert_LOD2.gltf" />
+    <LOD minSize="9" ModelFile="CapVert_LOD3.gltf" />
+    <LOD minSize="3" ModelFile="CapVert_LOD4.gltf" />
+    <LOD minSize="0" ModelFile="CapVert_LOD5.gltf" />
+  </LODS>
+</ModelInfo>

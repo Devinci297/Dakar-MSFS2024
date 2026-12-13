@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{253bf95d-b6f1-5669-b775-f44c3a664de5}" version="1.1">
+  <LODS>
+    <LOD minSize="42" ModelFile="Corniche_LOD0.gltf" />
+    <LOD minSize="21" ModelFile="Corniche_LOD1.gltf" />
+    <LOD minSize="10" ModelFile="Corniche_LOD2.gltf" />
+    <LOD minSize="5" ModelFile="Corniche_LOD3.gltf" />
+    <LOD minSize="2" ModelFile="Corniche_LOD4.gltf" />
+    <LOD minSize="0" ModelFile="Corniche_LOD5.gltf" />
+  </LODS>
+</ModelInfo>

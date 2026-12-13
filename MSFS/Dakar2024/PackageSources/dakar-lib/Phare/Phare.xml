@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{e296526c-34c8-5bea-8ed5-6bccb29e037d}" version="1.1">
+  <LODS>
+    <LOD minSize="16" ModelFile="Phare_LOD0.gltf" />
+    <LOD minSize="6" ModelFile="Phare_LOD1.gltf" />
+    <LOD minSize="2" ModelFile="Phare_LOD2.gltf" />
+    <LOD minSize="0.55" ModelFile="Phare_LOD3.gltf" />
+    <LOD minSize="0" ModelFile="Phare_LOD4.gltf" />
+  </LODS>
+  <Animation name="MamellesFlW5s" guid="6965072d-e856-5460-8a82-abb86aaf4d19" type="Standard" typeParam="AutoPlay" />
+</ModelInfo>

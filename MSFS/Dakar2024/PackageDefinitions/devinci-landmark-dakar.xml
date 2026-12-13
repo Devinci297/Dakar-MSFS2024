@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AssetPackage Version="1.17.1">
+  <PackageOrderHint>CUSTOM_LOCAL_SCENERY</PackageOrderHint>
+  <ItemSettings>
+    <ContentType>SCENERY</ContentType>
+    <Title>Dakar | Monument de la Renaissance africaine</Title>
+    <Manufacturer />
+    <Creator>Devinci</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <AssetGroups>
+    <AssetGroup Name="Teranga">
+      <Type>SimObject</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\SimObjects\Landmarks\Devinci_Dakar_Cup\</AssetDir>
+      <OutputDir>SimObjects\Landmarks\Devinci_Dakar_Teranga\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="DakarClock">
+      <Type>WorldScript</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Scenarii\DevinciDakar\</AssetDir>
+      <OutputDir>Scenarii\DevinciDakar\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="ContentInfo">
+      <Type>ContentInfo</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\devinci-landmark-dakar\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\devinci-landmark-dakar\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="DakarModels">
+      <Type>ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\dakar-lib\</AssetDir>
+      <OutputDir>scenery\devinci\dakar\models\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="DakarPlacement">
+      <Type>BGL</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\scene\</AssetDir>
+      <OutputDir>scenery\devinci\dakar\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

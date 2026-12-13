@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{99fa23ce-5084-5984-8e1f-4638b3a27127}" version="1.1">
+  <LODS>
+    <LOD minSize="43" ModelFile="Avenue_LOD0.gltf" />
+    <LOD minSize="15" ModelFile="Avenue_LOD1.gltf" />
+    <LOD minSize="4" ModelFile="Avenue_LOD2.gltf" />
+    <LOD minSize="0" ModelFile="Avenue_LOD3.gltf" />
+  </LODS>
+</ModelInfo>

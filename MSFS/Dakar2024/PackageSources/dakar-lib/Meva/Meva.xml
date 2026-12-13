@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{821af341-595f-53b5-935a-4e5ce8067bb8}" version="1.1">
+  <LODS>
+    <LOD minSize="23" ModelFile="Meva_LOD0.gltf" />
+    <LOD minSize="11" ModelFile="Meva_LOD1.gltf" />
+    <LOD minSize="4" ModelFile="Meva_LOD2.gltf" />
+    <LOD minSize="0" ModelFile="Meva_LOD3.gltf" />
+  </LODS>
+</ModelInfo>

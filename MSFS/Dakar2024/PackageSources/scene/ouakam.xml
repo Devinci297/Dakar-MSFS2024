@@ -1,0 +1,1766 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FSData version="9.0">
+  <SceneryObject displayName="Dakar Renaissance" instanceId="{638054ea-88ad-5ebf-86e2-6e05d7822ade}" lat="14.722143769" lon="-17.494955308" alt="71.75" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{271ef781-c80a-5dd4-8727-1d88385c0283}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Summit" instanceId="{af110fe3-a2e2-53e6-b8ed-befd9307fc4a}" lat="14.722143769" lon="-17.494955308" alt="71.75" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{2ac63abf-9086-5007-9292-bd050184315e}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Avenue" instanceId="{9fb86f90-7f6e-572a-9e43-72cfa70b8a81}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{99fa23ce-5084-5984-8e1f-4638b3a27127}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Mamelles" instanceId="{7ce0378a-3169-56ae-8e47-11c46763d620}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{468081b2-4a46-5702-93fa-05d1287cb10d}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Drapeaux" instanceId="{946c9814-1cf9-58d0-a7fe-4c5811c6413b}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{c2f7f9e4-8542-5032-b120-a230b4a958fc}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Palms" instanceId="{73e67dc9-072c-58d3-aea9-11a95c32971f}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{4f1d6d04-ba26-55dc-838a-b5a4fe09b6c9}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Corniche" instanceId="{06dc25a4-1f48-5736-bd24-529f01a2291a}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{253bf95d-b6f1-5669-b775-f44c3a664de5}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Ouakam" instanceId="{f11a8e6e-5931-5ce4-b186-bc91d0bb6d1a}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{94c70e31-8a88-5a67-9cb6-194216824f57}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Parvis" instanceId="{0ebd473f-5bf4-5c6d-9874-d67c5ae1dc37}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{cfb60785-9ee0-5af5-b8b8-1faf1d555ca8}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar CapVert" instanceId="{9346f92c-7b0f-524e-9fda-e390d25ec38a}" lat="14.72378" lon="-17.50185" alt="106.298" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="0" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{44b5b909-4bda-50f8-a83a-0132d8b48689}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs" instanceId="{3a1ce7a8-8643-5132-8b62-6664ae29dc61}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{1b6e5d8c-426f-57d9-9242-31b63df655dc}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Phare" instanceId="{be32ef16-fde9-5f3c-9b5e-c7c6aec6819f}" lat="14.72378" lon="-17.50185" alt="106.298" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="0" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{e296526c-34c8-5bea-8ed5-6bccb29e037d}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Meva" instanceId="{3e149074-82cc-58c6-b89e-00f0e054f49b}" lat="14.7229975" lon="-17.498273" alt="0" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" heading="346.0" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{821af341-595f-53b5-935a-4e5ce8067bb8}" scale="1" />
+  </SceneryObject>
+  <Rectangle displayName="Ouakam Summit" width="52" falloff="14" latitude="14.721917658" longitude="-17.494889592" latitude2="14.722346400" longitude2="-17.495014200" altitude="71.05" altitude2="71.05" priority="2" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Steps" width="25" falloff="16" latitude="14.722346400" longitude="-17.495014200" latitude2="14.723280274" longitude2="-17.495285618" altitude="70.65" altitude2="35.18" priority="3" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Court" width="96" falloff="12" latitude="14.723278674" longitude="-17.495285153" latitude2="14.723328940" longitude2="-17.495299762" altitude="35.53" altitude2="35.53" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Threshold" width="96" falloff="10" latitude="14.723328940" longitude="-17.495299762" latitude2="14.723444083" longitude2="-17.495333227" altitude="35.53" altitude2="32.75" priority="5" precision="TRUE" forceElevation="TRUE" />
+  <ExclusionRectangle displayName="Dakar clearing 0" latitudeMinimum="14.721881672" longitudeMinimum="-17.495224599" latitudeMaximum="14.722405866" longitudeMaximum="-17.494686017" excludeTreeObjects="TRUE" excludeGenericBuildingObjects="TRUE" excludeLibraryObjects="TRUE" />
+  <ExclusionRectangle displayName="Dakar clearing 39" latitudeMinimum="14.722320255" longitudeMinimum="-17.495221028" latitudeMaximum="14.722645617" longitudeMaximum="-17.494886736" excludeTreeObjects="TRUE" excludeGenericBuildingObjects="TRUE" />
+  <ExclusionRectangle displayName="Dakar clearing 68" latitudeMinimum="14.722572456" longitudeMinimum="-17.495294327" latitudeMaximum="14.722897818" longitudeMaximum="-17.494960035" excludeTreeObjects="TRUE" excludeGenericBuildingObjects="TRUE" />
+  <ExclusionRectangle displayName="Dakar clearing 97" latitudeMinimum="14.722824657" longitudeMinimum="-17.495367626" latitudeMaximum="14.723150019" longitudeMaximum="-17.495033334" excludeTreeObjects="TRUE" excludeGenericBuildingObjects="TRUE" />
+  <ExclusionRectangle displayName="Dakar clearing 124" latitudeMinimum="14.723068503" longitudeMinimum="-17.495426585" latitudeMaximum="14.723375789" longitudeMaximum="-17.495110863" excludeTreeObjects="TRUE" excludeGenericBuildingObjects="TRUE" />
+  <Polygon version="1.0" displayName="Meva - avenue Cheikh Anta Diop" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3bee4342-c75b-5657-b74f-c649c09317b4}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.722923728" lon="-17.498147107" />
+    <Vertex lat="14.722874839" lon="-17.498348572" />
+    <Vertex lat="14.723068905" lon="-17.498398287" />
+    <Vertex lat="14.723117794" lon="-17.498196821" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Renaissance - esplanade and stair gardens" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{c4d17f09-3d98-5468-9570-7485d105bcd8}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.721975209" lon="-17.494578209" />
+    <Vertex lat="14.721807927" lon="-17.495185809" />
+    <Vertex lat="14.722397008" lon="-17.495434220" />
+    <Vertex lat="14.722704368" lon="-17.495716556" />
+    <Vertex lat="14.723301973" lon="-17.495899892" />
+    <Vertex lat="14.723594716" lon="-17.494836591" />
+    <Vertex lat="14.723175963" lon="-17.494685935" />
+    <Vertex lat="14.722781359" lon="-17.494754604" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387475306" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{00557b1f-1433-5e1d-a837-c3c38e6fce16}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724659102" lon="-17.493631700" />
+    <Vertex lat="14.724689850" lon="-17.493794513" />
+    <Vertex lat="14.724796398" lon="-17.493773100" />
+    <Vertex lat="14.724765650" lon="-17.493610287" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387475307" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1bc86cc7-b3c8-5461-954f-a06e16734fdb}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724654129" lon="-17.494104541" />
+    <Vertex lat="14.724703293" lon="-17.494229172" />
+    <Vertex lat="14.724834859" lon="-17.494173770" />
+    <Vertex lat="14.724785818" lon="-17.494049017" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387475308" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2e3c55e2-1abb-5b5b-9db2-f89a23c44260}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724492016" lon="-17.494331532" />
+    <Vertex lat="14.724551275" lon="-17.494474493" />
+    <Vertex lat="14.724638995" lon="-17.494435671" />
+    <Vertex lat="14.724579614" lon="-17.494292704" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730224" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{51aaba5f-ced0-555d-a13f-7920737375b2}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724523102" lon="-17.493843100" />
+    <Vertex lat="14.724553850" lon="-17.494005913" />
+    <Vertex lat="14.724660398" lon="-17.493984500" />
+    <Vertex lat="14.724629650" lon="-17.493821687" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730225" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{61fca08e-e364-5e2d-b61d-d8d87a6e8cae}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724620302" lon="-17.493825700" />
+    <Vertex lat="14.724651050" lon="-17.493988513" />
+    <Vertex lat="14.724757598" lon="-17.493967100" />
+    <Vertex lat="14.724726850" lon="-17.493804287" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730227" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{d7e3e8fd-1c72-5bb8-9015-2be8eeef804e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724536002" lon="-17.493463500" />
+    <Vertex lat="14.724566750" lon="-17.493626313" />
+    <Vertex lat="14.724673298" lon="-17.493604900" />
+    <Vertex lat="14.724642550" lon="-17.493442087" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730230" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a5c884d0-2867-587c-8cc6-ba8e7bacf244}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724713478" lon="-17.493807470" />
+    <Vertex lat="14.724745692" lon="-17.493967241" />
+    <Vertex lat="14.724930206" lon="-17.493930843" />
+    <Vertex lat="14.724899423" lon="-17.493767847" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730233" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4af4e355-876c-5736-a7da-1768b2dc62d0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724714129" lon="-17.494240741" />
+    <Vertex lat="14.724763293" lon="-17.494365372" />
+    <Vertex lat="14.724894859" lon="-17.494309970" />
+    <Vertex lat="14.724845818" lon="-17.494185217" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387730235" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2bf85afe-67b8-5759-8280-a838a6b48239}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724651211" lon="-17.494469844" />
+    <Vertex lat="14.724710592" lon="-17.494612810" />
+    <Vertex lat="14.724798178" lon="-17.494573853" />
+    <Vertex lat="14.724738919" lon="-17.494430892" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737165" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2862f9dc-1223-5b53-9d96-935cbf5b93b9}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724572638" lon="-17.494937814" />
+    <Vertex lat="14.724646648" lon="-17.495102887" />
+    <Vertex lat="14.724741562" lon="-17.495057386" />
+    <Vertex lat="14.724667552" lon="-17.494892313" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737193" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{7197feae-009a-5041-a994-0ce6758b1729}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724478635" lon="-17.494749816" />
+    <Vertex lat="14.724552651" lon="-17.494914785" />
+    <Vertex lat="14.724647565" lon="-17.494869284" />
+    <Vertex lat="14.724573549" lon="-17.494704315" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737194" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1e453c22-7c39-5a71-b635-c89e836ee5b6}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724100774" lon="-17.494806927" />
+    <Vertex lat="14.724160117" lon="-17.494907569" />
+    <Vertex lat="14.724293912" lon="-17.494823385" />
+    <Vertex lat="14.724234697" lon="-17.494722619" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737195" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{c6c4e66f-dc3c-524c-a337-5fb9d6a1e97e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724155888" lon="-17.494897415" />
+    <Vertex lat="14.724215103" lon="-17.494998181" />
+    <Vertex lat="14.724349026" lon="-17.494913873" />
+    <Vertex lat="14.724289683" lon="-17.494813231" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737196" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{b52328aa-1de8-574c-bc16-f29f35780455}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724220874" lon="-17.494729327" />
+    <Vertex lat="14.724280221" lon="-17.494829976" />
+    <Vertex lat="14.724414014" lon="-17.494745675" />
+    <Vertex lat="14.724354791" lon="-17.494645022" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737197" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{d95cd9a9-6e84-5853-a8f7-e959b9f3fce2}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724115128" lon="-17.494455988" />
+    <Vertex lat="14.724189094" lon="-17.494598713" />
+    <Vertex lat="14.724289682" lon="-17.494543014" />
+    <Vertex lat="14.724215596" lon="-17.494400285" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 387737198" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3c8be057-a9d8-5753-ad37-ce8cf79f2b16}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724033981" lon="-17.494325650" />
+    <Vertex lat="14.724107052" lon="-17.494463461" />
+    <Vertex lat="14.724214929" lon="-17.494402352" />
+    <Vertex lat="14.724141738" lon="-17.494264538" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761739" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2563147f-ae38-5849-a825-7e16bca2f1f0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724127630" lon="-17.494265593" />
+    <Vertex lat="14.724201594" lon="-17.494408313" />
+    <Vertex lat="14.724302172" lon="-17.494352620" />
+    <Vertex lat="14.724228204" lon="-17.494209775" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761740" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{eee0d481-3318-5004-89f0-d563b95a999b}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723830730" lon="-17.494470293" />
+    <Vertex lat="14.723904694" lon="-17.494613013" />
+    <Vertex lat="14.724005272" lon="-17.494557320" />
+    <Vertex lat="14.723931304" lon="-17.494414475" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761741" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{b3640097-679e-59ec-be57-1b056a8da9fd}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724275388" lon="-17.494819115" />
+    <Vertex lat="14.724334603" lon="-17.494919881" />
+    <Vertex lat="14.724468526" lon="-17.494835573" />
+    <Vertex lat="14.724409183" lon="-17.494734931" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761742" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{87eeec4c-ceb6-5f3c-a848-4a80a7f85bed}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724255779" lon="-17.494992008" />
+    <Vertex lat="14.724324475" lon="-17.495094989" />
+    <Vertex lat="14.724426121" lon="-17.495022492" />
+    <Vertex lat="14.724357425" lon="-17.494919511" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761743" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9565d3da-7b9d-53d7-9106-3401584d4ab4}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724351279" lon="-17.494921108" />
+    <Vertex lat="14.724419975" lon="-17.495024089" />
+    <Vertex lat="14.724521621" lon="-17.494951592" />
+    <Vertex lat="14.724452925" lon="-17.494848611" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761744" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a30098a4-8bb5-5db7-b4f8-9537ca2f9a60}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724533879" lon="-17.494135325" />
+    <Vertex lat="14.724594271" lon="-17.494278742" />
+    <Vertex lat="14.724714030" lon="-17.494224764" />
+    <Vertex lat="14.724653519" lon="-17.494081469" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388761745" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6f21595a-4166-5487-aaea-487dc0dee114}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724287343" lon="-17.494203782" />
+    <Vertex lat="14.724338872" lon="-17.494374419" />
+    <Vertex lat="14.724485857" lon="-17.494327127" />
+    <Vertex lat="14.724434328" lon="-17.494156371" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846184" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{dea82a3d-3c47-54d8-ac4c-78f883c4795b}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724572316" lon="-17.494293732" />
+    <Vertex lat="14.724631575" lon="-17.494436693" />
+    <Vertex lat="14.724719295" lon="-17.494397871" />
+    <Vertex lat="14.724659914" lon="-17.494254904" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846194" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1368c90c-ed50-5e66-90b0-aea93d973df0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724507902" lon="-17.493306100" />
+    <Vertex lat="14.724538650" lon="-17.493468913" />
+    <Vertex lat="14.724645198" lon="-17.493447500" />
+    <Vertex lat="14.724614450" lon="-17.493284687" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846195" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{235bb6df-81be-500b-861a-555a288aaff0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724415602" lon="-17.493326200" />
+    <Vertex lat="14.724446350" lon="-17.493489013" />
+    <Vertex lat="14.724552898" lon="-17.493467600" />
+    <Vertex lat="14.724522150" lon="-17.493304787" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846196" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0f7c1e95-5cfb-50e4-94a5-f9c76fb81396}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724441502" lon="-17.493481900" />
+    <Vertex lat="14.724472250" lon="-17.493644713" />
+    <Vertex lat="14.724578798" lon="-17.493623300" />
+    <Vertex lat="14.724548050" lon="-17.493460487" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846198" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a47aa630-b240-5271-a11e-e053f736bdd1}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723653096" lon="-17.493579369" />
+    <Vertex lat="14.723753963" lon="-17.493680477" />
+    <Vertex lat="14.723823004" lon="-17.493606931" />
+    <Vertex lat="14.723722137" lon="-17.493505823" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846199" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{957aa90f-0f53-5e51-881c-0cbdf122f7b6}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723525034" lon="-17.493228533" />
+    <Vertex lat="14.723541132" lon="-17.493295627" />
+    <Vertex lat="14.723650572" lon="-17.493429644" />
+    <Vertex lat="14.723764665" lon="-17.493435572" />
+    <Vertex lat="14.723822929" lon="-17.493349120" />
+    <Vertex lat="14.723827579" lon="-17.493283046" />
+    <Vertex lat="14.723815885" lon="-17.493215395" />
+    <Vertex lat="14.723723415" lon="-17.493129126" />
+    <Vertex lat="14.723608374" lon="-17.493149062" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846202" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{d4f38b23-d08c-553a-ba1d-fa8b42127e39}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723136750" lon="-17.493029865" />
+    <Vertex lat="14.723279449" lon="-17.493147799" />
+    <Vertex lat="14.723441709" lon="-17.492936514" />
+    <Vertex lat="14.723411050" lon="-17.492879742" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846203" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{df2a53da-b7eb-550f-a607-27052c2b7233}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723717714" lon="-17.493125132" />
+    <Vertex lat="14.723838906" lon="-17.493240459" />
+    <Vertex lat="14.723896001" lon="-17.493176473" />
+    <Vertex lat="14.723774679" lon="-17.493061135" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388846206" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{fb27015b-59c9-5be5-bb9e-3b9220c6e212}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724474335" lon="-17.494569016" />
+    <Vertex lat="14.724548351" lon="-17.494733985" />
+    <Vertex lat="14.724643265" lon="-17.494688484" />
+    <Vertex lat="14.724569249" lon="-17.494523515" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388854137" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{b66e3980-0e32-5477-8373-8021f3718598}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724938757" lon="-17.493583775" />
+    <Vertex lat="14.724967324" lon="-17.493748947" />
+    <Vertex lat="14.725076344" lon="-17.493728939" />
+    <Vertex lat="14.725047775" lon="-17.493563639" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 388854140" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{289fc450-844e-5e0c-a714-f2f0669c37d0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724371492" lon="-17.495052885" />
+    <Vertex lat="14.724420673" lon="-17.495136868" />
+    <Vertex lat="14.724549408" lon="-17.495056215" />
+    <Vertex lat="14.724500227" lon="-17.494972232" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 494660156" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2d4a121b-05f1-5aa3-b01d-6dbb944a6ccf}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723983817" lon="-17.494359580" />
+    <Vertex lat="14.724051967" lon="-17.494489739" />
+    <Vertex lat="14.724111790" lon="-17.494456244" />
+    <Vertex lat="14.724043626" lon="-17.494325937" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 494660159" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a84ce6ed-3f8f-5481-9b48-1758de90758a}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723960205" lon="-17.494376724" />
+    <Vertex lat="14.724024326" lon="-17.494505206" />
+    <Vertex lat="14.724062417" lon="-17.494484999" />
+    <Vertex lat="14.723998152" lon="-17.494356470" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 508404320" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{718e004e-e6a3-5073-aaaa-4bd431b7bcdf}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724713734" lon="-17.493405867" />
+    <Vertex lat="14.724745608" lon="-17.493577494" />
+    <Vertex lat="14.724862666" lon="-17.493554233" />
+    <Vertex lat="14.724830792" lon="-17.493382606" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 853304892" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{03d61168-e885-5a1c-a7f5-8a3bcb650fa1}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723741640" lon="-17.493794495" />
+    <Vertex lat="14.723830756" lon="-17.493899095" />
+    <Vertex lat="14.724006241" lon="-17.493980953" />
+    <Vertex lat="14.724077940" lon="-17.493909254" />
+    <Vertex lat="14.723813574" lon="-17.493717757" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 853304893" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{af7a2033-eab3-55da-8b48-f6e841f73174}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724750002" lon="-17.493608300" />
+    <Vertex lat="14.724780750" lon="-17.493771113" />
+    <Vertex lat="14.724887298" lon="-17.493749700" />
+    <Vertex lat="14.724856550" lon="-17.493586887" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 854270541" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{c05195db-c4cc-5597-879b-89b317089aaf}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724179140" lon="-17.493379634" />
+    <Vertex lat="14.724187847" lon="-17.493429077" />
+    <Vertex lat="14.724380667" lon="-17.493577598" />
+    <Vertex lat="14.724419196" lon="-17.493534976" />
+    <Vertex lat="14.724407821" lon="-17.493419789" />
+    <Vertex lat="14.724331488" lon="-17.493357223" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 854270542" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{c48abb35-8608-5c6a-96c8-6e3afa014458}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724121797" lon="-17.493274130" />
+    <Vertex lat="14.724142172" lon="-17.493410900" />
+    <Vertex lat="14.724375507" lon="-17.493375453" />
+    <Vertex lat="14.724354804" lon="-17.493236987" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 860670536" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{f43c86c7-d5b4-5d48-af4e-51e99d364220}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724621236" lon="-17.493432566" />
+    <Vertex lat="14.724653106" lon="-17.493604295" />
+    <Vertex lat="14.724770164" lon="-17.493581034" />
+    <Vertex lat="14.724738294" lon="-17.493409305" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 860670538" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8f8224d7-e564-50f6-b6d1-5364ead34398}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724496002" lon="-17.493684200" />
+    <Vertex lat="14.724526750" lon="-17.493847013" />
+    <Vertex lat="14.724633298" lon="-17.493825600" />
+    <Vertex lat="14.724602550" lon="-17.493662787" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 860670539" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8c276f9d-5bef-57c5-93ca-a7e54451f48a}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724882602" lon="-17.493768700" />
+    <Vertex lat="14.724913350" lon="-17.493931513" />
+    <Vertex lat="14.725019898" lon="-17.493910100" />
+    <Vertex lat="14.724989150" lon="-17.493747287" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1086488377" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{d2f21f04-a608-5ac1-b793-1134492f2187}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.724172150" lon="-17.493963590" />
+    <Vertex lat="14.724262681" lon="-17.494022094" />
+    <Vertex lat="14.724328311" lon="-17.494017321" />
+    <Vertex lat="14.724502936" lon="-17.493969774" />
+    <Vertex lat="14.724488515" lon="-17.493884540" />
+    <Vertex lat="14.724412115" lon="-17.493680943" />
+    <Vertex lat="14.724362229" lon="-17.493661682" />
+    <Vertex lat="14.724203119" lon="-17.493889993" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694364" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9962dfc4-5d2d-5cb5-8dc8-e82d281cf1fc}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723306140" lon="-17.493692927" />
+    <Vertex lat="14.723316072" lon="-17.493757083" />
+    <Vertex lat="14.723380492" lon="-17.493746373" />
+    <Vertex lat="14.723370396" lon="-17.493682217" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694366" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{e5c65999-dd13-50fc-9c80-11d453a76cbc}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723168234" lon="-17.493654893" />
+    <Vertex lat="14.723175670" lon="-17.493713857" />
+    <Vertex lat="14.723240066" lon="-17.493705207" />
+    <Vertex lat="14.723232630" lon="-17.493646243" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694377" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5ad1da87-0c97-5135-8a5e-2adf7240562e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723337439" lon="-17.494038074" />
+    <Vertex lat="14.723347262" lon="-17.494101761" />
+    <Vertex lat="14.723420663" lon="-17.494089701" />
+    <Vertex lat="14.723410837" lon="-17.494026164" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694378" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{e4d4c8ea-6ffb-52e6-9184-8b02b51b6d99}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723256155" lon="-17.494082324" />
+    <Vertex lat="14.723249677" lon="-17.494209262" />
+    <Vertex lat="14.723322245" lon="-17.494213176" />
+    <Vertex lat="14.723328723" lon="-17.494086238" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694379" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a79fa802-5d28-5f50-b710-99fa307fa084}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723000405" lon="-17.493992635" />
+    <Vertex lat="14.723039789" lon="-17.494104710" />
+    <Vertex lat="14.723112310" lon="-17.494077368" />
+    <Vertex lat="14.723072796" lon="-17.493965287" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam 1140694380" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2aca2dd9-9f1e-565d-89d9-479698bc7146}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723094971" lon="-17.493968780" />
+    <Vertex lat="14.723133143" lon="-17.494076121" />
+    <Vertex lat="14.723200544" lon="-17.494050524" />
+    <Vertex lat="14.723162242" lon="-17.493943175" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche - viaduct and approaches" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{79e22550-5397-568d-8226-dfcbf1c20c8e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.722818924" lon="-17.494148512" />
+    <Vertex lat="14.722730101" lon="-17.494318739" />
+    <Vertex lat="14.723136801" lon="-17.494541911" />
+    <Vertex lat="14.723230865" lon="-17.494597746" />
+    <Vertex lat="14.723324993" lon="-17.494657733" />
+    <Vertex lat="14.723511021" lon="-17.494781512" />
+    <Vertex lat="14.723646497" lon="-17.494892571" />
+    <Vertex lat="14.723847374" lon="-17.495046693" />
+    <Vertex lat="14.723967893" lon="-17.495146510" />
+    <Vertex lat="14.724072205" lon="-17.495236935" />
+    <Vertex lat="14.724144672" lon="-17.495303644" />
+    <Vertex lat="14.724214896" lon="-17.495374434" />
+    <Vertex lat="14.724269262" lon="-17.495434614" />
+    <Vertex lat="14.724322976" lon="-17.495500416" />
+    <Vertex lat="14.724526987" lon="-17.495770448" />
+    <Vertex lat="14.724678216" lon="-17.495655719" />
+    <Vertex lat="14.724469444" lon="-17.495379341" />
+    <Vertex lat="14.724410932" lon="-17.495307654" />
+    <Vertex lat="14.724364555" lon="-17.495255671" />
+    <Vertex lat="14.724288812" lon="-17.495177811" />
+    <Vertex lat="14.724211112" lon="-17.495105135" />
+    <Vertex lat="14.724102992" lon="-17.495010663" />
+    <Vertex lat="14.723979115" lon="-17.494907445" />
+    <Vertex lat="14.723761421" lon="-17.494739720" />
+    <Vertex lat="14.723638412" lon="-17.494637962" />
+    <Vertex lat="14.723537453" lon="-17.494567497" />
+    <Vertex lat="14.723360874" lon="-17.494452971" />
+    <Vertex lat="14.723261132" lon="-17.494392134" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam - forecourt parking" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{bc3fd22e-ebdc-58b0-bf1e-fd0ef16ba4cf}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723206820" lon="-17.496235526" />
+    <Vertex lat="14.723011602" lon="-17.496191197" />
+    <Vertex lat="14.722827108" lon="-17.496853197" />
+    <Vertex lat="14.723037339" lon="-17.496904250" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Ouakam - rond point" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1a26db33-df76-53de-aca7-7ba55e3518b1}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723647725" lon="-17.494477566" />
+    <Vertex lat="14.723689508" lon="-17.494485752" />
+    <Vertex lat="14.723732040" lon="-17.494486358" />
+    <Vertex lat="14.723774028" lon="-17.494479367" />
+    <Vertex lat="14.723814196" lon="-17.494464990" />
+    <Vertex lat="14.723851325" lon="-17.494443666" />
+    <Vertex lat="14.723884285" lon="-17.494416041" />
+    <Vertex lat="14.723912076" lon="-17.494382955" />
+    <Vertex lat="14.723933853" lon="-17.494345413" />
+    <Vertex lat="14.723948954" lon="-17.494304557" />
+    <Vertex lat="14.723956920" lon="-17.494261627" />
+    <Vertex lat="14.723957510" lon="-17.494217928" />
+    <Vertex lat="14.723950706" lon="-17.494174787" />
+    <Vertex lat="14.723936713" lon="-17.494133516" />
+    <Vertex lat="14.723915959" lon="-17.494095369" />
+    <Vertex lat="14.723889072" lon="-17.494061504" />
+    <Vertex lat="14.723856870" lon="-17.494032950" />
+    <Vertex lat="14.723820331" lon="-17.494010576" />
+    <Vertex lat="14.723780566" lon="-17.493995060" />
+    <Vertex lat="14.723738783" lon="-17.493986875" />
+    <Vertex lat="14.723696252" lon="-17.493986269" />
+    <Vertex lat="14.723654264" lon="-17.493993260" />
+    <Vertex lat="14.723614095" lon="-17.494007636" />
+    <Vertex lat="14.723576967" lon="-17.494028961" />
+    <Vertex lat="14.723544006" lon="-17.494056586" />
+    <Vertex lat="14.723516216" lon="-17.494089672" />
+    <Vertex lat="14.723494439" lon="-17.494127213" />
+    <Vertex lat="14.723479338" lon="-17.494168069" />
+    <Vertex lat="14.723471371" lon="-17.494210999" />
+    <Vertex lat="14.723470781" lon="-17.494254698" />
+    <Vertex lat="14.723477586" lon="-17.494297839" />
+    <Vertex lat="14.723491578" lon="-17.494339110" />
+    <Vertex lat="14.723512333" lon="-17.494377258" />
+    <Vertex lat="14.723539220" lon="-17.494411123" />
+    <Vertex lat="14.723571422" lon="-17.494439676" />
+    <Vertex lat="14.723607960" lon="-17.494462051" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 0" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{28dca2f3-60dd-5784-b064-f7793b2697e0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723541995" lon="-17.493782884" />
+    <Vertex lat="14.723449440" lon="-17.493631196" />
+    <Vertex lat="14.723382360" lon="-17.493674404" />
+    <Vertex lat="14.723475960" lon="-17.493827804" />
+    <Vertex lat="14.723562011" lon="-17.493942214" />
+    <Vertex lat="14.723649610" lon="-17.494025501" />
+    <Vertex lat="14.723665747" lon="-17.494043034" />
+    <Vertex lat="14.723678384" lon="-17.494061779" />
+    <Vertex lat="14.723745616" lon="-17.494018821" />
+    <Vertex lat="14.723727288" lon="-17.493991816" />
+    <Vertex lat="14.723706162" lon="-17.493968554" />
+    <Vertex lat="14.723622528" lon="-17.493889653" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 1" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{e2baf699-2e6c-5676-a5f9-5b5d85bf7a58}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723501984" lon="-17.494053841" />
+    <Vertex lat="14.723501415" lon="-17.494156368" />
+    <Vertex lat="14.723580585" lon="-17.494156832" />
+    <Vertex lat="14.723579787" lon="-17.494037784" />
+    <Vertex lat="14.723557457" lon="-17.493954257" />
+    <Vertex lat="14.723509657" lon="-17.493817457" />
+    <Vertex lat="14.723468997" lon="-17.493717786" />
+    <Vertex lat="14.723460730" lon="-17.493683314" />
+    <Vertex lat="14.723454990" lon="-17.493646386" />
+    <Vertex lat="14.723376810" lon="-17.493659214" />
+    <Vertex lat="14.723383464" lon="-17.493701130" />
+    <Vertex lat="14.723392864" lon="-17.493740330" />
+    <Vertex lat="14.723435495" lon="-17.493845953" />
+    <Vertex lat="14.723482420" lon="-17.493980248" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 2" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3284e7ca-dab0-5975-90a3-ce92db05ee20}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723943439" lon="-17.494104039" />
+    <Vertex lat="14.723878226" lon="-17.494080077" />
+    <Vertex lat="14.723852174" lon="-17.494154923" />
+    <Vertex lat="14.723930177" lon="-17.494182483" />
+    <Vertex lat="14.724191649" lon="-17.494216703" />
+    <Vertex lat="14.724201751" lon="-17.494137897" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 3" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{9472db2c-44d4-5fa6-a859-e038e4805af3}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724211292" lon="-17.494214108" />
+    <Vertex lat="14.724182108" lon="-17.494140492" />
+    <Vertex lat="14.724010021" lon="-17.494209924" />
+    <Vertex lat="14.723939890" lon="-17.494252998" />
+    <Vertex lat="14.723869029" lon="-17.494286002" />
+    <Vertex lat="14.723900971" lon="-17.494358398" />
+    <Vertex lat="14.723973971" lon="-17.494324398" />
+    <Vertex lat="14.724040744" lon="-17.494282969" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 4" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{33f29347-4179-5c2e-852a-0c6921ca6e99}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723146962" lon="-17.493082195" />
+    <Vertex lat="14.723070664" lon="-17.493155528" />
+    <Vertex lat="14.723129872" lon="-17.493226636" />
+    <Vertex lat="14.723165619" lon="-17.493287556" />
+    <Vertex lat="14.723246555" lon="-17.493436351" />
+    <Vertex lat="14.723369627" lon="-17.493677708" />
+    <Vertex lat="14.723462173" lon="-17.493627892" />
+    <Vertex lat="14.723338773" lon="-17.493385892" />
+    <Vertex lat="14.723255537" lon="-17.493232888" />
+    <Vertex lat="14.723212848" lon="-17.493161284" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 5" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a91ffbb5-576d-5f60-85fa-adaa127b0503}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724246283" lon="-17.494107910" />
+    <Vertex lat="14.724182612" lon="-17.494126581" />
+    <Vertex lat="14.724210788" lon="-17.494228019" />
+    <Vertex lat="14.724277288" lon="-17.494208519" />
+    <Vertex lat="14.724344162" lon="-17.494180451" />
+    <Vertex lat="14.724542593" lon="-17.494136353" />
+    <Vertex lat="14.724796779" lon="-17.494068591" />
+    <Vertex lat="14.725153585" lon="-17.493981526" />
+    <Vertex lat="14.725129862" lon="-17.493878892" />
+    <Vertex lat="14.724772538" lon="-17.493966083" />
+    <Vertex lat="14.724517828" lon="-17.494033974" />
+    <Vertex lat="14.724317958" lon="-17.494078346" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 6" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{95e470b7-07ad-5c4b-a3c6-0b96ece79c5b}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723645278" lon="-17.495002362" />
+    <Vertex lat="14.723761478" lon="-17.494440862" />
+    <Vertex lat="14.723684922" lon="-17.494424138" />
+    <Vertex lat="14.723569649" lon="-17.494981160" />
+    <Vertex lat="14.723513631" lon="-17.495104610" />
+    <Vertex lat="14.723584569" lon="-17.495138590" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 7" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{6a6fe7e6-1b0d-5d19-a69f-872690b13781}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723611271" lon="-17.494438930" />
+    <Vertex lat="14.723614954" lon="-17.494374378" />
+    <Vertex lat="14.723539077" lon="-17.494369808" />
+    <Vertex lat="14.723535462" lon="-17.494433163" />
+    <Vertex lat="14.723522246" lon="-17.494545973" />
+    <Vertex lat="14.723502209" lon="-17.494768861" />
+    <Vertex lat="14.723513846" lon="-17.494844287" />
+    <Vertex lat="14.723524822" lon="-17.494865516" />
+    <Vertex lat="14.723550059" lon="-17.494890640" />
+    <Vertex lat="14.723544363" lon="-17.494952972" />
+    <Vertex lat="14.723516592" lon="-17.495107149" />
+    <Vertex lat="14.723591331" lon="-17.495121360" />
+    <Vertex lat="14.723619411" lon="-17.494965467" />
+    <Vertex lat="14.723627439" lon="-17.494879286" />
+    <Vertex lat="14.723625252" lon="-17.494862108" />
+    <Vertex lat="14.723616047" lon="-17.494847593" />
+    <Vertex lat="14.723586543" lon="-17.494818221" />
+    <Vertex lat="14.723578365" lon="-17.494770812" />
+    <Vertex lat="14.723597884" lon="-17.494553696" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 8" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{64371197-606e-501f-a8ee-4cde0d6d529a}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723563779" lon="-17.495328062" />
+    <Vertex lat="14.723605805" lon="-17.495110600" />
+    <Vertex lat="14.723507760" lon="-17.495090598" />
+    <Vertex lat="14.723466123" lon="-17.495306053" />
+    <Vertex lat="14.723336319" lon="-17.495794594" />
+    <Vertex lat="14.723280955" lon="-17.496019513" />
+    <Vertex lat="14.723191805" lon="-17.496322982" />
+    <Vertex lat="14.723039456" lon="-17.496944574" />
+    <Vertex lat="14.723136388" lon="-17.496969653" />
+    <Vertex lat="14.723288452" lon="-17.496349223" />
+    <Vertex lat="14.723377583" lon="-17.496045827" />
+    <Vertex lat="14.723432885" lon="-17.495821128" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 9" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{21abd1fc-150a-5f4a-bc77-53a31659597d}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723010830" lon="-17.495803392" />
+    <Vertex lat="14.722955344" lon="-17.495771254" />
+    <Vertex lat="14.722918684" lon="-17.495838071" />
+    <Vertex lat="14.722973196" lon="-17.495869644" />
+    <Vertex lat="14.723111484" lon="-17.495961211" />
+    <Vertex lat="14.723310384" lon="-17.496070611" />
+    <Vertex lat="14.723345616" lon="-17.496002989" />
+    <Vertex lat="14.723148062" lon="-17.495894329" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 10" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5dc1c8c0-0ccb-5fee-9a12-3b1e8f098084}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723459261" lon="-17.494372992" />
+    <Vertex lat="14.723549461" lon="-17.494360992" />
+    <Vertex lat="14.723540339" lon="-17.494288608" />
+    <Vertex lat="14.723452664" lon="-17.494300273" />
+    <Vertex lat="14.723371506" lon="-17.494299076" />
+    <Vertex lat="14.723223920" lon="-17.494257721" />
+    <Vertex lat="14.723016655" lon="-17.494183635" />
+    <Vertex lat="14.722952670" lon="-17.494153075" />
+    <Vertex lat="14.722922726" lon="-17.494219261" />
+    <Vertex lat="14.722991629" lon="-17.494251967" />
+    <Vertex lat="14.723204055" lon="-17.494327808" />
+    <Vertex lat="14.723357155" lon="-17.494370708" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 11" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{97f90c0c-59ea-541b-8163-b54e8fb568b1}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723791218" lon="-17.494485390" />
+    <Vertex lat="14.723829399" lon="-17.494432316" />
+    <Vertex lat="14.723773001" lon="-17.494389484" />
+    <Vertex lat="14.723728901" lon="-17.494450784" />
+    <Vertex lat="14.723722155" lon="-17.494469204" />
+    <Vertex lat="14.723718655" lon="-17.494512304" />
+    <Vertex lat="14.723788545" lon="-17.494518296" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 12" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{50f950d5-bfe3-5f5a-805b-3472115dd558}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723829053" lon="-17.494579783" />
+    <Vertex lat="14.723783223" lon="-17.494497815" />
+    <Vertex lat="14.723723977" lon="-17.494532785" />
+    <Vertex lat="14.723772677" lon="-17.494619885" />
+    <Vertex lat="14.723779896" lon="-17.494628899" />
+    <Vertex lat="14.723872814" lon="-17.494710293" />
+    <Vertex lat="14.723980845" lon="-17.494764924" />
+    <Vertex lat="14.724357685" lon="-17.495202794" />
+    <Vertex lat="14.724372585" lon="-17.495213694" />
+    <Vertex lat="14.724394400" lon="-17.495220141" />
+    <Vertex lat="14.724411000" lon="-17.495219141" />
+    <Vertex lat="14.724426551" lon="-17.495214214" />
+    <Vertex lat="14.724472059" lon="-17.495186215" />
+    <Vertex lat="14.724436956" lon="-17.495125987" />
+    <Vertex lat="14.724400524" lon="-17.495147954" />
+    <Vertex lat="14.724027628" lon="-17.494713290" />
+    <Vertex lat="14.724017086" lon="-17.494705007" />
+    <Vertex lat="14.723906960" lon="-17.494649317" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 13" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{1ed039e9-5abf-56b8-85c4-3c761f6df81b}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724336909" lon="-17.494520984" />
+    <Vertex lat="14.723986609" lon="-17.494705684" />
+    <Vertex lat="14.724017391" lon="-17.494767316" />
+    <Vertex lat="14.724367691" lon="-17.494582616" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 14" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{07f04e4a-3630-5c2e-903d-b3758f066c2d}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724229703" lon="-17.494165797" />
+    <Vertex lat="14.724318803" lon="-17.494559797" />
+    <Vertex lat="14.724385797" lon="-17.494543803" />
+    <Vertex lat="14.724296697" lon="-17.494149803" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 15" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a788dbe4-91ba-586a-b91d-1afeebdac00c}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724493474" lon="-17.494092372" />
+    <Vertex lat="14.724565926" lon="-17.494078228" />
+    <Vertex lat="14.724436011" lon="-17.493375785" />
+    <Vertex lat="14.724363558" lon="-17.493389924" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Corniche road 16" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{f575b975-3c17-56f2-9cf1-506b46a0db26}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724285915" lon="-17.494135268" />
+    <Vertex lat="14.724308015" lon="-17.494154768" />
+    <Vertex lat="14.724349585" lon="-17.494105032" />
+    <Vertex lat="14.724330707" lon="-17.494088375" />
+    <Vertex lat="14.724298393" lon="-17.494039485" />
+    <Vertex lat="14.724289432" lon="-17.494030447" />
+    <Vertex lat="14.724277771" lon="-17.494025661" />
+    <Vertex lat="14.724123770" lon="-17.493996561" />
+    <Vertex lat="14.724028499" lon="-17.493986744" />
+    <Vertex lat="14.723922731" lon="-17.493942885" />
+    <Vertex lat="14.723814820" lon="-17.493868363" />
+    <Vertex lat="14.723714582" lon="-17.493720293" />
+    <Vertex lat="14.723606017" lon="-17.493586225" />
+    <Vertex lat="14.723593260" lon="-17.493574310" />
+    <Vertex lat="14.723551513" lon="-17.493623889" />
+    <Vertex lat="14.723558653" lon="-17.493630235" />
+    <Vertex lat="14.723663624" lon="-17.493759762" />
+    <Vertex lat="14.723765743" lon="-17.493910719" />
+    <Vertex lat="14.723774203" lon="-17.493919305" />
+    <Vertex lat="14.723889903" lon="-17.493999205" />
+    <Vertex lat="14.724008860" lon="-17.494049297" />
+    <Vertex lat="14.724113533" lon="-17.494061285" />
+    <Vertex lat="14.724253104" lon="-17.494087658" />
+  </Polygon>
+  <ExclusionRectangle displayName="Ouakam - replace twin bridge spans" latitudeMinimum="14.723265735" longitudeMinimum="-17.494994188" latitudeMaximum="14.723910704" longitudeMaximum="-17.494453261" excludeExtrusionBridgeObjects="TRUE" />
+  <ExclusionRectangle displayName="Monument - open arrival court" latitudeMinimum="14.722858274" longitudeMinimum="-17.495832290" latitudeMaximum="14.723565022" longitudeMaximum="-17.494747307" excludeGenericBuildingObjects="TRUE" excludeTreeObjects="TRUE" />
+  <Rectangle displayName="Ouakam roundabout and passage" width="51" falloff="7" latitude="14.723782475" longitude="-17.493984034" latitude2="14.723543853" longitude2="-17.494850759" altitude="28.030" altitude2="31.170" priority="5" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam frontage" width="9.2" falloff="4" latitude="14.723532715" longitude="-17.495252834" latitude2="14.723476135" longitude2="-17.495458346" altitude="32.920" altitude2="32.920" priority="7" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Corniche west" width="14" falloff="4" latitude="14.723482223" longitude="-17.495460115" latitude2="14.723258360" longitude2="-17.496273228" altitude="32.920" altitude2="34.810" priority="6" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam parking" width="37" falloff="5" latitude="14.723162549" longitude="-17.496235731" latitude2="14.722975587" longitude2="-17.496914814" altitude="34.880" altitude2="36.080" priority="6" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 1-0" width="8.8" falloff="3" latitude="14.723415900" longitude="-17.493652800" latitude2="14.723509500" longitude2="-17.493806200" altitude="30.696" altitude2="30.314" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 1-1" width="8.8" falloff="3" latitude="14.723509500" longitude="-17.493806200" latitude2="14.723593300" longitude2="-17.493917300" altitude="30.314" altitude2="29.877" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 1-2" width="8.8" falloff="3" latitude="14.723593300" longitude="-17.493917300" latitude2="14.723677400" longitude2="-17.493996500" altitude="29.877" altitude2="29.461" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 1-3" width="8.8" falloff="3" latitude="14.723677400" longitude="-17.493996500" latitude2="14.723695900" longitude2="-17.494016600" altitude="29.461" altitude2="29.376" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-0" width="8.8" falloff="3" latitude="14.723541000" longitude="-17.494156600" latitude2="14.723541600" longitude2="-17.494048500" altitude="30.557" altitude2="30.387" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-1" width="8.8" falloff="3" latitude="14.723541600" longitude="-17.494048500" latitude2="14.723520200" longitude2="-17.493968000" altitude="30.387" altitude2="30.394" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-2" width="8.8" falloff="3" latitude="14.723520200" longitude="-17.493968000" latitude2="14.723472400" longitude2="-17.493831200" altitude="30.394" altitude2="30.583" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-3" width="8.8" falloff="3" latitude="14.723472400" longitude="-17.493831200" latitude2="14.723431300" longitude2="-17.493730600" altitude="30.583" altitude2="30.727" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-4" width="8.8" falloff="3" latitude="14.723431300" longitude="-17.493730600" latitude2="14.723421900" longitude2="-17.493691400" altitude="30.727" altitude2="30.723" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 2-5" width="8.8" falloff="3" latitude="14.723421900" longitude="-17.493691400" latitude2="14.723415900" longitude2="-17.493652800" altitude="30.723" altitude2="30.696" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 3-0" width="8.6" falloff="3" latitude="14.723865200" longitude="-17.494117500" latitude2="14.723934600" longitude2="-17.494143000" altitude="28.473" altitude2="28.320" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 3-1" width="8.6" falloff="3" latitude="14.723934600" longitude="-17.494143000" latitude2="14.724003100" longitude2="-17.494151100" altitude="28.320" altitude2="28.209" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 3-2" width="8.6" falloff="3" latitude="14.724003100" longitude="-17.494151100" latitude2="14.724196700" longitude2="-17.494177300" altitude="28.209" altitude2="26.796" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 4-0" width="8.6" falloff="3" latitude="14.724196700" longitude="-17.494177300" latitude2="14.724110200" longitude2="-17.494213500" altitude="26.796" altitude2="27.618" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 4-1" width="8.6" falloff="3" latitude="14.724110200" longitude="-17.494213500" latitude2="14.724023700" longitude2="-17.494247100" altitude="27.618" altitude2="28.347" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 4-2" width="8.6" falloff="3" latitude="14.724023700" longitude="-17.494247100" latitude2="14.723958000" longitude2="-17.494288200" altitude="28.347" altitude2="28.714" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 4-3" width="8.6" falloff="3" latitude="14.723958000" longitude="-17.494288200" latitude2="14.723885000" longitude2="-17.494322200" altitude="28.714" altitude2="28.958" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 5-0" width="11.6" falloff="3" latitude="14.723108813" longitude="-17.493118862" latitude2="14.723125600" longitude2="-17.493137300" altitude="31.849" altitude2="31.754" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 5-1" width="11.6" falloff="3" latitude="14.723125600" longitude="-17.493137300" latitude2="14.723163500" longitude2="-17.493184200" altitude="31.754" altitude2="31.512" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 5-3" width="11.6" falloff="3" latitude="14.723172600" longitude="-17.493195500" latitude2="14.723210800" longitude2="-17.493260600" altitude="31.461" altitude2="31.327" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 5-4" width="11.6" falloff="3" latitude="14.723210800" longitude="-17.493260600" latitude2="14.723292500" longitude2="-17.493410800" altitude="31.327" altitude2="31.109" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 5-5" width="11.6" falloff="3" latitude="14.723292500" longitude="-17.493410800" latitude2="14.723415900" longitude2="-17.493652800" altitude="31.109" altitude2="30.696" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 6-0" width="11.4" falloff="3" latitude="14.724196700" longitude="-17.494177300" latitude2="14.724263200" longitude2="-17.494157800" altitude="26.796" altitude2="26.484" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 6-1" width="11.4" falloff="3" latitude="14.724263200" longitude="-17.494157800" latitude2="14.724328800" longitude2="-17.494129900" altitude="26.484" altitude2="26.197" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 6-2" width="11.4" falloff="3" latitude="14.724328800" longitude="-17.494129900" latitude2="14.724529700" longitude2="-17.494085300" altitude="26.197" altitude2="25.521" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 6-3" width="11.4" falloff="3" latitude="14.724529700" longitude="-17.494085300" latitude2="14.724784400" longitude2="-17.494017400" altitude="25.521" altitude2="24.925" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 6-4" width="11.4" falloff="3" latitude="14.724784400" longitude="-17.494017400" latitude2="14.725141724" longitude2="-17.493930209" altitude="24.925" altitude2="24.511" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 10-0" width="8.3" falloff="3" latitude="14.722937014" longitude="-17.495804662" latitude2="14.722992500" longitude2="-17.495836800" altitude="38.285" altitude2="37.535" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 10-1" width="8.3" falloff="3" latitude="14.722992500" longitude="-17.495836800" latitude2="14.723129100" longitude2="-17.495927400" altitude="37.535" altitude2="35.835" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 10-2" width="8.3" falloff="3" latitude="14.723129100" longitude="-17.495927400" latitude2="14.723328000" longitude2="-17.496036800" altitude="35.835" altitude2="34.230" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 11-0" width="7.9" falloff="3" latitude="14.723544900" longitude="-17.494324800" latitude2="14.723454700" longitude2="-17.494336800" altitude="30.678" altitude2="31.497" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 11-1" width="7.9" falloff="3" latitude="14.723454700" longitude="-17.494336800" latitude2="14.723366500" longitude2="-17.494335500" altitude="31.497" altitude2="32.374" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 11-2" width="7.9" falloff="3" latitude="14.723366500" longitude="-17.494335500" latitude2="14.723213400" longitude2="-17.494292600" altitude="32.374" altitude2="34.033" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 11-3" width="7.9" falloff="3" latitude="14.723213400" longitude="-17.494292600" latitude2="14.723003300" longitude2="-17.494217500" altitude="34.033" altitude2="36.580" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 11-4" width="7.9" falloff="3" latitude="14.723003300" longitude="-17.494217500" latitude2="14.722937698" longitude2="-17.494186168" altitude="36.580" altitude2="37.182" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 12-0" width="7.8" falloff="3" latitude="14.723801200" longitude="-17.494410900" latitude2="14.723757100" longitude2="-17.494472200" altitude="29.388" altitude2="29.658" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 12-1" width="7.8" falloff="3" latitude="14.723757100" longitude="-17.494472200" latitude2="14.723753600" longitude2="-17.494515300" altitude="29.658" altitude2="29.795" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 13-0" width="7.6" falloff="3" latitude="14.723753600" longitude="-17.494515300" latitude2="14.723802300" longitude2="-17.494602400" altitude="29.795" altitude2="29.966" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 13-1" width="7.6" falloff="3" latitude="14.723802300" longitude="-17.494602400" latitude2="14.723887900" longitude2="-17.494678800" altitude="29.966" altitude2="29.940" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 13-2" width="7.6" falloff="3" latitude="14.723887900" longitude="-17.494678800" latitude2="14.724002000" longitude2="-17.494736500" altitude="29.940" altitude2="28.598" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 13-3" width="7.6" falloff="3" latitude="14.724002000" longitude="-17.494736500" latitude2="14.724377500" longitude2="-17.495174200" altitude="28.598" altitude2="26.597" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 13-6" width="7.6" falloff="3" latitude="14.724409000" longitude="-17.495184100" latitude2="14.724454508" longitude2="-17.495156101" altitude="26.419" altitude2="26.191" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 14-0" width="7.5" falloff="3" latitude="14.724002000" longitude="-17.494736500" latitude2="14.724352300" longitude2="-17.494551800" altitude="28.598" altitude2="26.292" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 15-0" width="7.65" falloff="3" latitude="14.724352300" longitude="-17.494551800" latitude2="14.724263200" longitude2="-17.494157800" altitude="26.292" altitude2="26.484" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 16-0" width="8.2" falloff="3" latitude="14.724529700" longitude="-17.494085300" latitude2="14.724453100" longitude2="-17.493671100" altitude="25.521" altitude2="25.599" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 16-1" width="8.2" falloff="3" latitude="14.724453100" longitude="-17.493671100" latitude2="14.724440000" longitude2="-17.493600400" altitude="25.599" altitude2="25.633" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 16-2" width="8.2" falloff="3" latitude="14.724440000" longitude="-17.493600400" latitude2="14.724399785" longitude2="-17.493382855" altitude="25.633" altitude2="25.693" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-0" width="7.1" falloff="3" latitude="14.724328800" longitude="-17.494129900" latitude2="14.724306700" longitude2="-17.494110400" altitude="26.197" altitude2="26.278" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-1" width="7.1" falloff="3" latitude="14.724306700" longitude="-17.494110400" latitude2="14.724272000" longitude2="-17.494057900" altitude="26.278" altitude2="26.381" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-2" width="7.1" falloff="3" latitude="14.724272000" longitude="-17.494057900" latitude2="14.724152400" longitude2="-17.494035300" altitude="26.381" altitude2="27.140" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-3" width="7.1" falloff="3" latitude="14.724152400" longitude="-17.494035300" latitude2="14.724118000" longitude2="-17.494028800" altitude="27.140" altitude2="27.394" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-4" width="7.1" falloff="3" latitude="14.724118000" longitude="-17.494028800" latitude2="14.724020800" longitude2="-17.494018900" altitude="27.394" altitude2="27.779" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-5" width="7.1" falloff="3" latitude="14.724020800" longitude="-17.494018900" latitude2="14.723907700" longitude2="-17.493972000" altitude="27.779" altitude2="27.990" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-6" width="7.1" falloff="3" latitude="14.723907700" longitude="-17.493972000" latitude2="14.723792000" longitude2="-17.493892100" altitude="27.990" altitude2="28.539" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-7" width="7.1" falloff="3" latitude="14.723792000" longitude="-17.493892100" latitude2="14.723703200" longitude2="-17.493759900" altitude="28.539" altitude2="28.886" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-8" width="7.1" falloff="3" latitude="14.723703200" longitude="-17.493759900" latitude2="14.723688800" longitude2="-17.493739600" altitude="28.886" altitude2="28.942" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam link 17-9" width="7.1" falloff="3" latitude="14.723688800" longitude="-17.493739600" latitude2="14.723581500" longitude2="-17.493607200" altitude="28.942" altitude2="29.428" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam deck approach 46" width="18.7" falloff="5" latitude="14.722774512" longitude="-17.494233625" latitude2="14.722905111" longitude2="-17.494305111" altitude="39.760" altitude2="38.718" priority="7" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam deck approach 62" width="18.7" falloff="5" latitude="14.722905111" longitude="-17.494305111" latitude2="14.723052115" longitude2="-17.494385237" altitude="38.918" altitude2="38.034" priority="7" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam deck approach 268" width="18.7" falloff="5" latitude="14.724492610" longitude="-17.495566751" latitude2="14.724602602" longitude2="-17.495713083" altitude="26.915" altitude2="25.600" priority="7" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Stage and screen" width="17.31" falloff="4.45" latitude="14.723181153" longitude="-17.495423760" latitude2="14.723096529" longitude2="-17.495731134" altitude="36.620" altitude2="36.570" priority="5" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Inscription" width="10.1" falloff="1.5" latitude="14.723159753" longitude="-17.495366394" latitude2="14.723253937" longitude2="-17.495393767" altitude="38.970" altitude2="35.570" priority="5" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 0" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{39d9b115-56e6-567c-8748-e1cc06f68113}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.723118488" lon="-17.497023152" />
+    <Vertex lat="14.723133058" lon="-17.496970231" />
+    <Vertex lat="14.723042787" lon="-17.496943995" />
+    <Vertex lat="14.723027666" lon="-17.496998994" />
+    <Vertex lat="14.722567694" lon="-17.498883830" />
+    <Vertex lat="14.722658906" lon="-17.498906370" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 0-0" width="9.2" falloff="3.2" latitude="14.723087922" longitude="-17.496957113" latitude2="14.723027182" longitude2="-17.497198975" altitude="36.047" altitude2="36.211" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-1" width="9.2" falloff="3.2" latitude="14.723027182" longitude="-17.497198975" latitude2="14.722968002" longitude2="-17.497441265" altitude="36.211" altitude2="36.152" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-2" width="9.2" falloff="3.2" latitude="14.722968002" longitude="-17.497441265" latitude2="14.722908822" longitude2="-17.497683555" altitude="36.152" altitude2="36.029" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-3" width="9.2" falloff="3.2" latitude="14.722908822" longitude="-17.497683555" latitude2="14.722849643" longitude2="-17.497925845" altitude="36.029" altitude2="35.965" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-4" width="9.2" falloff="3.2" latitude="14.722849643" longitude="-17.497925845" latitude2="14.722790463" longitude2="-17.498168135" altitude="35.965" altitude2="35.764" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-5" width="9.2" falloff="3.2" latitude="14.722790463" longitude="-17.498168135" latitude2="14.722731283" longitude2="-17.498410425" altitude="35.764" altitude2="35.447" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-6" width="9.2" falloff="3.2" latitude="14.722731283" longitude="-17.498410425" latitude2="14.722672104" longitude2="-17.498652715" altitude="35.447" altitude2="35.118" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 0-7" width="9.2" falloff="3.2" latitude="14.722672104" longitude="-17.498652715" latitude2="14.722613300" longitude2="-17.498895100" altitude="35.118" altitude2="35.156" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 1" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5d34466e-91f3-513b-b597-c11b0161c916}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.725640236" lon="-17.500205691" />
+    <Vertex lat="14.725831827" lon="-17.500324754" />
+    <Vertex lat="14.725877573" lon="-17.500247046" />
+    <Vertex lat="14.725681388" lon="-17.500125298" />
+    <Vertex lat="14.725415488" lon="-17.499988498" />
+    <Vertex lat="14.725086031" lon="-17.499838188" />
+    <Vertex lat="14.724653219" lon="-17.499657001" />
+    <Vertex lat="14.724179757" lon="-17.499467715" />
+    <Vertex lat="14.723273971" lon="-17.499132636" />
+    <Vertex lat="14.722731725" lon="-17.498911105" />
+    <Vertex lat="14.722455602" lon="-17.498752433" />
+    <Vertex lat="14.722193088" lon="-17.498576201" />
+    <Vertex lat="14.721459481" lon="-17.498027190" />
+    <Vertex lat="14.721218854" lon="-17.497840172" />
+    <Vertex lat="14.720483788" lon="-17.497281698" />
+    <Vertex lat="14.720312295" lon="-17.497164304" />
+    <Vertex lat="14.720133994" lon="-17.497065787" />
+    <Vertex lat="14.720010598" lon="-17.497014475" />
+    <Vertex lat="14.719702586" lon="-17.496926952" />
+    <Vertex lat="14.719642632" lon="-17.496916419" />
+    <Vertex lat="14.719628032" lon="-17.497005988" />
+    <Vertex lat="14.719681685" lon="-17.497015220" />
+    <Vertex lat="14.719979728" lon="-17.497099605" />
+    <Vertex lat="14.720094347" lon="-17.497146993" />
+    <Vertex lat="14.720265054" lon="-17.497241092" />
+    <Vertex lat="14.720432093" lon="-17.497355372" />
+    <Vertex lat="14.721166141" lon="-17.497913072" />
+    <Vertex lat="14.721407306" lon="-17.498100498" />
+    <Vertex lat="14.722142028" lon="-17.498650340" />
+    <Vertex lat="14.722411124" lon="-17.498830929" />
+    <Vertex lat="14.722691133" lon="-17.498991834" />
+    <Vertex lat="14.723243301" lon="-17.499217813" />
+    <Vertex lat="14.724148807" lon="-17.499552786" />
+    <Vertex lat="14.724620352" lon="-17.499741306" />
+    <Vertex lat="14.725052408" lon="-17.499922179" />
+    <Vertex lat="14.725216064" lon="-17.499995412" />
+    <Vertex lat="14.725377018" lon="-17.500070271" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 1-0" width="8.6" falloff="3.2" latitude="14.725854700" longitude="-17.500285900" latitude2="14.725645472" longitude2="-17.500157603" altitude="24.474" altitude2="24.471" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-1" width="8.6" falloff="3.2" latitude="14.725645472" longitude="-17.500157603" latitude2="14.725427556" longitude2="-17.500045489" altitude="24.471" altitude2="24.473" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-2" width="8.6" falloff="3.2" latitude="14.725427556" longitude="-17.500045489" latitude2="14.725205964" longitude2="-17.499941365" altitude="24.473" altitude2="24.482" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-3" width="8.6" falloff="3.2" latitude="14.725205964" longitude="-17.499941365" latitude2="14.724981521" longitude2="-17.499843842" altitude="24.482" altitude2="24.582" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-4" width="8.6" falloff="3.2" latitude="14.724981521" longitude="-17.499843842" latitude2="14.724755836" longitude2="-17.499749337" altitude="24.582" altitude2="24.837" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-5" width="8.6" falloff="3.2" latitude="14.724755836" longitude="-17.499749337" latitude2="14.724529886" longitude2="-17.499655512" altitude="24.837" altitude2="25.262" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-6" width="8.6" falloff="3.2" latitude="14.724529886" longitude="-17.499655512" latitude2="14.724302690" longitude2="-17.499564915" altitude="25.262" altitude2="25.869" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-7" width="8.6" falloff="3.2" latitude="14.724302690" longitude="-17.499564915" latitude2="14.724074304" longitude2="-17.499477599" altitude="25.869" altitude2="26.689" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-8" width="8.6" falloff="3.2" latitude="14.724074304" longitude="-17.499477599" latitude2="14.723845060" longitude2="-17.499392616" altitude="26.689" altitude2="27.700" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-9" width="8.6" falloff="3.2" latitude="14.723845060" longitude="-17.499392616" latitude2="14.723615815" longitude2="-17.499307633" altitude="27.700" altitude2="28.905" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-10" width="8.6" falloff="3.2" latitude="14.723615815" longitude="-17.499307633" latitude2="14.723386570" longitude2="-17.499222651" altitude="28.905" altitude2="30.199" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-11" width="8.6" falloff="3.2" latitude="14.723386570" longitude="-17.499222651" latitude2="14.723158554" longitude2="-17.499134338" altitude="30.199" altitude2="31.505" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-12" width="8.6" falloff="3.2" latitude="14.723158554" longitude="-17.499134338" latitude2="14.722932099" longitude2="-17.499041796" altitude="31.505" altitude2="32.877" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-13" width="8.6" falloff="3.2" latitude="14.722932099" longitude="-17.499041796" latitude2="14.722706052" longitude2="-17.498948381" altitude="32.877" altitude2="34.377" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-14" width="8.6" falloff="3.2" latitude="14.722706052" longitude="-17.498948381" latitude2="14.722493348" longitude2="-17.498826157" altitude="34.377" altitude2="36.101" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-15" width="8.6" falloff="3.2" latitude="14.722493348" longitude="-17.498826157" latitude2="14.722286854" longitude2="-17.498693390" altitude="36.101" altitude2="37.820" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-16" width="8.6" falloff="3.2" latitude="14.722286854" longitude="-17.498693390" latitude2="14.722085687" longitude2="-17.498552173" altitude="37.820" altitude2="40.014" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-17" width="8.6" falloff="3.2" latitude="14.722085687" longitude="-17.498552173" latitude2="14.721888647" longitude2="-17.498404815" altitude="40.014" altitude2="42.296" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-18" width="8.6" falloff="3.2" latitude="14.721888647" longitude="-17.498404815" latitude2="14.721692354" longitude2="-17.498256409" altitude="42.296" altitude2="44.612" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-19" width="8.6" falloff="3.2" latitude="14.721692354" longitude="-17.498256409" latitude2="14.721494949" longitude2="-17.498109569" altitude="44.612" altitude2="46.825" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-20" width="8.6" falloff="3.2" latitude="14.721494949" longitude="-17.498109569" latitude2="14.721299605" longitude2="-17.497959867" altitude="46.825" altitude2="48.772" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-21" width="8.6" falloff="3.2" latitude="14.721299605" longitude="-17.497959867" latitude2="14.721104485" longitude2="-17.497809843" altitude="48.772" altitude2="50.308" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-22" width="8.6" falloff="3.2" latitude="14.721104485" longitude="-17.497809843" latitude2="14.720908465" longitude2="-17.497661055" altitude="50.308" altitude2="51.549" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-23" width="8.6" falloff="3.2" latitude="14.720908465" longitude="-17.497661055" latitude2="14.720712557" longitude2="-17.497512112" altitude="51.549" altitude2="52.510" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-24" width="8.6" falloff="3.2" latitude="14.720712557" longitude="-17.497512112" latitude2="14.720516649" longitude2="-17.497363169" altitude="52.510" altitude2="53.048" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-25" width="8.6" falloff="3.2" latitude="14.720516649" longitude="-17.497363169" latitude2="14.720315893" longitude2="-17.497221319" altitude="53.048" altitude2="53.072" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-26" width="8.6" falloff="3.2" latitude="14.720315893" longitude="-17.497221319" latitude2="14.720102242" longitude2="-17.497101311" altitude="53.072" altitude2="52.803" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 1-27" width="8.6" falloff="3.2" latitude="14.720102242" longitude="-17.497101311" latitude2="14.719871834" longitude2="-17.497020776" altitude="52.803" altitude2="52.349" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 2" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{64fe7d19-cfd0-5849-9b63-3016b608a9ab}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.722725566" lon="-17.499023592" />
+    <Vertex lat="14.722742455" lon="-17.498960625" />
+    <Vertex lat="14.722682945" lon="-17.498943775" />
+    <Vertex lat="14.722664545" lon="-17.499012375" />
+    <Vertex lat="14.722663577" lon="-17.499023825" />
+    <Vertex lat="14.722673714" lon="-17.499129111" />
+    <Vertex lat="14.722756326" lon="-17.499471768" />
+    <Vertex lat="14.722837853" lon="-17.499789875" />
+    <Vertex lat="14.722844267" lon="-17.499802439" />
+    <Vertex lat="14.722855371" lon="-17.499810871" />
+    <Vertex lat="14.722963190" lon="-17.499858530" />
+    <Vertex lat="14.723145817" lon="-17.499900981" />
+    <Vertex lat="14.723424186" lon="-17.499970267" />
+    <Vertex lat="14.723680192" lon="-17.500026336" />
+    <Vertex lat="14.723824881" lon="-17.500051221" />
+    <Vertex lat="14.723860298" lon="-17.500070388" />
+    <Vertex lat="14.723894515" lon="-17.500096410" />
+    <Vertex lat="14.723911715" lon="-17.500116283" />
+    <Vertex lat="14.723923320" lon="-17.500138329" />
+    <Vertex lat="14.723929687" lon="-17.500163572" />
+    <Vertex lat="14.723930681" lon="-17.500190126" />
+    <Vertex lat="14.723916554" lon="-17.500268973" />
+    <Vertex lat="14.723912713" lon="-17.500321173" />
+    <Vertex lat="14.723974330" lon="-17.500324971" />
+    <Vertex lat="14.723977742" lon="-17.500277412" />
+    <Vertex lat="14.723992383" lon="-17.500192552" />
+    <Vertex lat="14.723990537" lon="-17.500152773" />
+    <Vertex lat="14.723981520" lon="-17.500117106" />
+    <Vertex lat="14.723963085" lon="-17.500081068" />
+    <Vertex lat="14.723937626" lon="-17.500050998" />
+    <Vertex lat="14.723906807" lon="-17.500025736" />
+    <Vertex lat="14.723862388" lon="-17.499999334" />
+    <Vertex lat="14.723839316" lon="-17.499989398" />
+    <Vertex lat="14.723692391" lon="-17.499964160" />
+    <Vertex lat="14.723437474" lon="-17.499908329" />
+    <Vertex lat="14.723160125" lon="-17.499839285" />
+    <Vertex lat="14.722979655" lon="-17.499797332" />
+    <Vertex lat="14.722893739" lon="-17.499758866" />
+    <Vertex lat="14.722794732" lon="-17.499371360" />
+    <Vertex lat="14.722734212" lon="-17.499116305" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 2-0" width="5.65" falloff="3.2" latitude="14.722712700" longitude="-17.498952200" latitude2="14.722721369" longitude2="-17.499196063" altitude="34.322" altitude2="33.826" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-1" width="5.65" falloff="3.2" latitude="14.722721369" longitude="-17.499196063" latitude2="14.722779636" longitude2="-17.499437820" altitude="33.826" altitude2="33.172" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-2" width="5.65" falloff="3.2" latitude="14.722779636" longitude="-17.499437820" latitude2="14.722841276" longitude2="-17.499678696" altitude="33.172" altitude2="32.826" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-3" width="5.65" falloff="3.2" latitude="14.722841276" longitude="-17.499678696" latitude2="14.722996382" longitude2="-17.499833732" altitude="32.826" altitude2="32.267" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-4" width="5.65" falloff="3.2" latitude="14.722996382" longitude="-17.499833732" latitude2="14.723232532" longitude2="-17.499889939" altitude="32.267" altitude2="31.181" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-5" width="5.65" falloff="3.2" latitude="14.723232532" longitude="-17.499889939" latitude2="14.723468362" longitude2="-17.499947518" altitude="31.181" altitude2="30.040" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 2-6" width="5.65" falloff="3.2" latitude="14.723468362" longitude="-17.499947518" latitude2="14.723705604" longitude2="-17.499998581" altitude="30.040" altitude2="28.923" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 3" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{4c4a5828-717b-5457-9598-2c8f5d783f37}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.725936237" lon="-17.500428526" />
+    <Vertex lat="14.725981837" lon="-17.500476526" />
+    <Vertex lat="14.726025363" lon="-17.500432874" />
+    <Vertex lat="14.725980890" lon="-17.500386060" />
+    <Vertex lat="14.725953367" lon="-17.500350267" />
+    <Vertex lat="14.725876902" lon="-17.500264546" />
+    <Vertex lat="14.725832498" lon="-17.500307254" />
+    <Vertex lat="14.725907400" lon="-17.500391205" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 3-0" width="5.550000000000001" falloff="3.2" latitude="14.726003600" longitude="-17.500454700" latitude2="14.725854700" longitude2="-17.500285900" altitude="24.474" altitude2="24.474" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 4" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{2b73f05f-abfa-5dc4-bcdb-0feca5c8f2e0}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.725932805" lon="-17.500280221" />
+    <Vertex lat="14.725864505" lon="-17.500256321" />
+    <Vertex lat="14.725844895" lon="-17.500315479" />
+    <Vertex lat="14.725912339" lon="-17.500339079" />
+    <Vertex lat="14.725954059" lon="-17.500356429" />
+    <Vertex lat="14.725990059" lon="-17.500367529" />
+    <Vertex lat="14.726030751" lon="-17.500376559" />
+    <Vertex lat="14.726072259" lon="-17.500378625" />
+    <Vertex lat="14.726074541" lon="-17.500316175" />
+    <Vertex lat="14.726040873" lon="-17.500314876" />
+    <Vertex lat="14.726006358" lon="-17.500307306" />
+    <Vertex lat="14.725972943" lon="-17.500297004" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 4-0" width="5.550000000000001" falloff="3.2" latitude="14.725854700" longitude="-17.500285900" latitude2="14.726073400" longitude2="-17.500347400" altitude="24.474" altitude2="24.473" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 5" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{b0dbd595-e953-5217-bb80-050eeba1f40e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.726080484" lon="-17.500649893" />
+    <Vertex lat="14.726115153" lon="-17.500655807" />
+    <Vertex lat="14.726150278" lon="-17.500654659" />
+    <Vertex lat="14.726184510" lon="-17.500646492" />
+    <Vertex lat="14.726216533" lon="-17.500631620" />
+    <Vertex lat="14.726245117" lon="-17.500610615" />
+    <Vertex lat="14.726269164" lon="-17.500584283" />
+    <Vertex lat="14.726287749" lon="-17.500553638" />
+    <Vertex lat="14.726300158" lon="-17.500519857" />
+    <Vertex lat="14.726305914" lon="-17.500484237" />
+    <Vertex lat="14.726304796" lon="-17.500448148" />
+    <Vertex lat="14.726296847" lon="-17.500412976" />
+    <Vertex lat="14.726282372" lon="-17.500380074" />
+    <Vertex lat="14.726261928" lon="-17.500350705" />
+    <Vertex lat="14.726236301" lon="-17.500325998" />
+    <Vertex lat="14.726206474" lon="-17.500306903" />
+    <Vertex lat="14.726173595" lon="-17.500294154" />
+    <Vertex lat="14.726138927" lon="-17.500288239" />
+    <Vertex lat="14.726103802" lon="-17.500289388" />
+    <Vertex lat="14.726069570" lon="-17.500297555" />
+    <Vertex lat="14.726037546" lon="-17.500312427" />
+    <Vertex lat="14.726008962" lon="-17.500333432" />
+    <Vertex lat="14.725984916" lon="-17.500359763" />
+    <Vertex lat="14.725966331" lon="-17.500390409" />
+    <Vertex lat="14.725953922" lon="-17.500424190" />
+    <Vertex lat="14.725948166" lon="-17.500459810" />
+    <Vertex lat="14.725949284" lon="-17.500495899" />
+    <Vertex lat="14.725957233" lon="-17.500531071" />
+    <Vertex lat="14.725971707" lon="-17.500563973" />
+    <Vertex lat="14.725992151" lon="-17.500593342" />
+    <Vertex lat="14.726017779" lon="-17.500618049" />
+    <Vertex lat="14.726047605" lon="-17.500637144" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Mamelles link 6" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{a0d02c84-c080-5a15-a231-4cc80b21d28e}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.724737496" lon="-17.495749884" />
+    <Vertex lat="14.724673561" lon="-17.495659874" />
+    <Vertex lat="14.724531642" lon="-17.495766292" />
+    <Vertex lat="14.724594930" lon="-17.495855391" />
+    <Vertex lat="14.724722852" lon="-17.496045261" />
+    <Vertex lat="14.724865381" lon="-17.496294086" />
+    <Vertex lat="14.725924277" lon="-17.498535489" />
+    <Vertex lat="14.726013186" lon="-17.498777565" />
+    <Vertex lat="14.726075302" lon="-17.498983365" />
+    <Vertex lat="14.726120198" lon="-17.499182917" />
+    <Vertex lat="14.726144260" lon="-17.499355166" />
+    <Vertex lat="14.726152443" lon="-17.499723862" />
+    <Vertex lat="14.726142350" lon="-17.499878439" />
+    <Vertex lat="14.726098955" lon="-17.500206802" />
+    <Vertex lat="14.726073742" lon="-17.500342074" />
+    <Vertex lat="14.726246301" lon="-17.500376028" />
+    <Vertex lat="14.726272566" lon="-17.500234609" />
+    <Vertex lat="14.726317475" lon="-17.499893215" />
+    <Vertex lat="14.726328174" lon="-17.499724749" />
+    <Vertex lat="14.726319727" lon="-17.499344641" />
+    <Vertex lat="14.726292217" lon="-17.499145982" />
+    <Vertex lat="14.726244070" lon="-17.498933068" />
+    <Vertex lat="14.726180215" lon="-17.498721503" />
+    <Vertex lat="14.726084061" lon="-17.498460309" />
+    <Vertex lat="14.725021762" lon="-17.496211727" />
+    <Vertex lat="14.724872630" lon="-17.495950839" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 6-0" width="18.26" falloff="3.2" latitude="14.724602602" longitude="-17.495713083" latitude2="14.724737794" longitude2="-17.495908858" altitude="25.880" altitude2="25.300" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-1" width="18.26" falloff="3.2" latitude="14.724737794" longitude="-17.495908858" latitude2="14.724862740" longitude2="-17.496111524" altitude="25.300" altitude2="24.918" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-2" width="18.26" falloff="3.2" latitude="14.724862740" longitude="-17.496111524" latitude2="14.724976065" longitude2="-17.496321279" altitude="24.918" altitude2="24.685" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-3" width="18.26" falloff="3.2" latitude="14.724976065" longitude="-17.496321279" latitude2="14.725078352" longitude2="-17.496537116" altitude="24.685" altitude2="24.550" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-4" width="18.26" falloff="3.2" latitude="14.725078352" longitude="-17.496537116" latitude2="14.725180187" longitude2="-17.496753179" altitude="24.550" altitude2="24.483" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-5" width="18.26" falloff="3.2" latitude="14.725180187" longitude="-17.496753179" latitude2="14.725282021" longitude2="-17.496969242" altitude="24.483" altitude2="24.459" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-6" width="18.26" falloff="3.2" latitude="14.725282021" longitude="-17.496969242" latitude2="14.725383856" longitude2="-17.497185305" altitude="24.459" altitude2="24.460" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-7" width="18.26" falloff="3.2" latitude="14.725383856" longitude="-17.497185305" latitude2="14.725485690" longitude2="-17.497401369" altitude="24.460" altitude2="24.460" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-8" width="18.26" falloff="3.2" latitude="14.725485690" longitude="-17.497401369" latitude2="14.725587717" longitude2="-17.497617336" altitude="24.460" altitude2="24.459" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-9" width="18.26" falloff="3.2" latitude="14.725587717" longitude="-17.497617336" latitude2="14.725689835" longitude2="-17.497833258" altitude="24.459" altitude2="24.459" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-10" width="18.26" falloff="3.2" latitude="14.725689835" longitude="-17.497833258" latitude2="14.725791953" longitude2="-17.498049180" altitude="24.459" altitude2="24.459" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-11" width="18.26" falloff="3.2" latitude="14.725791953" longitude="-17.498049180" latitude2="14.725894070" longitude2="-17.498265102" altitude="24.459" altitude2="24.460" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-12" width="18.26" falloff="3.2" latitude="14.725894070" longitude="-17.498265102" latitude2="14.725996188" longitude2="-17.498481024" altitude="24.460" altitude2="24.461" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-13" width="18.26" falloff="3.2" latitude="14.725996188" longitude="-17.498481024" latitude2="14.726080383" longitude2="-17.498704875" altitude="24.461" altitude2="24.462" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-14" width="18.26" falloff="3.2" latitude="14.726080383" longitude="-17.498704875" latitude2="14.726152154" longitude2="-17.498933261" altitude="24.462" altitude2="24.463" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-15" width="18.26" falloff="3.2" latitude="14.726152154" longitude="-17.498933261" latitude2="14.726206671" longitude2="-17.499166630" altitude="24.463" altitude2="24.464" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-16" width="18.26" falloff="3.2" latitude="14.726206671" longitude="-17.499166630" latitude2="14.726233608" longitude2="-17.499404815" altitude="24.464" altitude2="24.466" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-17" width="18.26" falloff="3.2" latitude="14.726233608" longitude="-17.499404815" latitude2="14.726239087" longitude2="-17.499644807" altitude="24.466" altitude2="24.468" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-18" width="18.26" falloff="3.2" latitude="14.726239087" longitude="-17.499644807" latitude2="14.726229999" longitude2="-17.499884505" altitude="24.468" altitude2="24.469" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-19" width="18.26" falloff="3.2" latitude="14.726229999" longitude="-17.499884505" latitude2="14.726199533" longitude2="-17.500122507" altitude="24.469" altitude2="24.471" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 6-20" width="18.26" falloff="3.2" latitude="14.726199533" longitude="-17.500122507" latitude2="14.726160021" longitude2="-17.500359051" altitude="24.471" altitude2="24.473" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 7" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{67ea22a8-fbf0-5475-9808-647eaff3116d}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.722732965" lon="-17.494313152" />
+    <Vertex lat="14.722816059" lon="-17.494154099" />
+    <Vertex lat="14.722481646" lon="-17.493969846" />
+    <Vertex lat="14.722152851" lon="-17.493794877" />
+    <Vertex lat="14.722072051" lon="-17.493955173" />
+    <Vertex lat="14.722399188" lon="-17.494129250" />
+  </Polygon>
+  <Rectangle displayName="Ouakam Mamelles 7-0" width="18.26" falloff="3.2" latitude="14.722774512" longitude="-17.494233625" latitude2="14.722609629" longitude2="-17.494142743" altitude="39.840" altitude2="40.732" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 7-1" width="18.26" falloff="3.2" latitude="14.722609629" longitude="-17.494142743" latitude2="14.722444717" longitude2="-17.494051916" altitude="40.732" altitude2="41.660" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Rectangle displayName="Ouakam Mamelles 7-2" width="18.26" falloff="3.2" latitude="14.722444717" longitude="-17.494051916" latitude2="14.722278601" longitude2="-17.493963437" altitude="41.660" altitude2="42.815" priority="4" precision="TRUE" forceElevation="TRUE" />
+  <Polygon version="1.0" displayName="Mamelles link 8" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{3c21b682-d449-51d6-8c32-1f015a105b29}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.726174899" lon="-17.500597506" />
+    <Vertex lat="14.726100412" lon="-17.500590108" />
+    <Vertex lat="14.726068258" lon="-17.500918234" />
+    <Vertex lat="14.726142689" lon="-17.500926193" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Mamelles link 9" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{0125487f-7139-5d4b-8a47-43c81526847f}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="ExclusionFlags" guid="{4CACC252-E6DC-419A-B20C-16EC601DF70E}" type="UINT32" value="2" />
+    <Vertex lat="14.726226483" lon="-17.500386135" />
+    <Vertex lat="14.726247811" lon="-17.500454000" />
+    <Vertex lat="14.726546201" lon="-17.500357706" />
+    <Vertex lat="14.726525976" lon="-17.500289485" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Dakar - keep the stair clear" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5e28a4ce-1027-5218-87d0-67297cac3380}" />
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0" />
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0" />
+    <Attribute name="VegetationFalloff" guid="{E82ABE17-FB4C-4F67-A28C-ED41969AEAD6}" type="FLOAT32" value="0" />
+    <Vertex lat="14.722312435" lon="-17.495077864" />
+    <Vertex lat="14.723274713" lon="-17.495357537" />
+    <Vertex lat="14.723312204" lon="-17.495221363" />
+    <Vertex lat="14.722349926" lon="-17.494941690" />
+  </Polygon>
+  <ExclusionRectangle displayName="Lower stair palm exclusion" latitudeMinimum="14.722958789" longitudeMinimum="-17.495277659" latitudeMaximum="14.723239858" longitudeMaximum="-17.495128563" excludeTreeObjects="TRUE" />
+  <SceneryObject displayName="Dakar Teranga cinema" instanceId="{14657d3d-0d4b-516a-a017-c3d2d5e4f53c}" lat="14.723195711" lon="-17.495684061" alt="42.075" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimObject containerTitle="Devinci_Dakar_Teranga" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 0" instanceId="{3acc491f-7f02-5cd8-881d-c6c25965b41f}" lat="14.723274417" lon="-17.495266979" alt="36.602" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="349.67416" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 1" instanceId="{b2074f63-04e8-5b4c-9f9d-efa68b47d805}" lat="14.723276902" lon="-17.495257954" alt="36.602" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="340.35976" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 2" instanceId="{820e9c69-fa4c-5ca0-aac6-6e47329040d4}" lat="14.723244333" lon="-17.495248521" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.56576" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 3" instanceId="{4fa8e417-235f-5850-9a77-4560983de43f}" lat="14.723246818" lon="-17.495239497" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.41408" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 4" instanceId="{ef55c081-0c1f-5608-bb45-37348a4a1daf}" lat="14.723249302" lon="-17.495230472" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.12581" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 5" instanceId="{e7bc51f1-5c77-59f3-b286-627540d0e91a}" lat="14.723225987" lon="-17.495235329" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.97763" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 6" instanceId="{e5c42b78-4cd0-5cd9-bfcd-0de2548bc40a}" lat="14.723228471" lon="-17.495226305" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.59388" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 7" instanceId="{391a1725-3bcd-5833-ab4e-25e7d7a6a1b1}" lat="14.723230956" lon="-17.495217280" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.00023" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 8" instanceId="{157c20f9-5f4c-516a-9c36-83469452bb11}" lat="14.723173935" lon="-17.495233891" alt="40.394" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.00659" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 9" instanceId="{6e48b6e4-2c97-517d-bc10-edaab357025e}" lat="14.723130900" lon="-17.495214577" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="341.19294" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 10" instanceId="{68706f0d-1eea-58be-a603-397d57bcefd8}" lat="14.723133385" lon="-17.495205552" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="352.04097" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 11" instanceId="{b1e672a9-cd2c-53f1-8972-d43a6d845b55}" lat="14.723135869" lon="-17.495196528" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="337.46526" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 12" instanceId="{b89b7f3b-a2c7-5c81-9562-f7c4b3e16563}" lat="14.723107968" lon="-17.495202077" alt="43.417" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="335.70375" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 13" instanceId="{ab6966b3-eb97-5a17-b895-fcc82ce95657}" lat="14.723110452" lon="-17.495193052" alt="43.417" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.04123" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 14" instanceId="{0180d4c5-9a98-56b9-bbad-d326d8c9fe56}" lat="14.723041965" lon="-17.495203413" alt="45.432" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.29527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 15" instanceId="{934ddd8f-993c-5f64-859d-a9e544927834}" lat="14.723005503" lon="-17.495176191" alt="47.210" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.05142" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasA 16" instanceId="{d8695d17-95a8-5311-84ec-9fd15c418a34}" lat="14.723007988" lon="-17.495167166" alt="47.210" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.94129" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 17" instanceId="{94dfc9b6-1d93-5efc-a6b0-638f9896db5f}" lat="14.723247479" lon="-17.495300959" alt="37.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.07073" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 18" instanceId="{79bafa6a-785b-5c5a-ac6f-d9075087ffb7}" lat="14.723244994" lon="-17.495309983" alt="37.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.22526" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 19" instanceId="{9c050215-144d-59e4-920f-323561b1f039}" lat="14.723190074" lon="-17.495285941" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.69289" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 20" instanceId="{27942079-872a-5d7b-89d9-680551b4b7fe}" lat="14.723187589" lon="-17.495294966" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.22220" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 21" instanceId="{612134da-e071-5a79-b649-0880e0273231}" lat="14.723138581" lon="-17.495266510" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.66038" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 22" instanceId="{11f5c3d0-53b3-539a-86a7-760da1071152}" lat="14.723136096" lon="-17.495275535" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.86660" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 23" instanceId="{cd8476b5-9f79-58db-8797-668667186b16}" lat="14.723133611" lon="-17.495284559" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.61708" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 24" instanceId="{650f44da-4b6b-53f8-9d20-f4cfd8673c7e}" lat="14.723052570" lon="-17.495244724" alt="44.543" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="339.24090" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 25" instanceId="{a12080aa-c7d6-5120-a4f3-6debee0f469a}" lat="14.723010587" lon="-17.495221589" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.83268" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsBasB 26" instanceId="{7f1f9272-ddb1-5cbc-994f-25b070bddbae}" lat="14.723008103" lon="-17.495230613" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.74722" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 27" instanceId="{f81d314f-fb6b-5607-a217-7032db3f2265}" lat="14.722960760" lon="-17.495180138" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.00290" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 28" instanceId="{329eb425-cc3b-5521-8dd1-487873feae64}" lat="14.722963245" lon="-17.495171114" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.14569" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 29" instanceId="{fbae7080-9871-5b09-b4af-ccfb09c993e2}" lat="14.722965729" lon="-17.495162089" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.94910" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 30" instanceId="{120e3707-194e-5eb5-91cb-bbf78cac5300}" lat="14.722914237" lon="-17.495141563" alt="50.647" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 31" instanceId="{565eab5f-1040-5fea-9de4-dccef1d6b3ea}" lat="14.722853744" lon="-17.495138853" alt="52.483" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.05179" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 32" instanceId="{b1a163c2-f0cc-5e92-83c9-7493aa73179a}" lat="14.722856229" lon="-17.495129828" alt="52.483" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.53809" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 33" instanceId="{28baa50b-db77-5c8e-956e-35a8e9dc73cc}" lat="14.722822560" lon="-17.495124391" alt="53.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="347.73689" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 34" instanceId="{4f3aed45-95c7-5873-a182-17e3c5799c1e}" lat="14.722825045" lon="-17.495115366" alt="53.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="334.39827" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 35" instanceId="{585981e3-da88-51be-b8f7-6989db103c6f}" lat="14.722754811" lon="-17.495100140" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.64742" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 36" instanceId="{073debc3-59be-5d28-a993-0d5352da1159}" lat="14.722757296" lon="-17.495091115" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.86014" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 37" instanceId="{8e88d49c-3310-52b9-9539-6275c5489b9a}" lat="14.722711472" lon="-17.495081929" alt="58.231" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.38094" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 38" instanceId="{03b32308-9b02-502d-b09f-e5d68d0f3634}" lat="14.722690495" lon="-17.495078293" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.04962" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreA 39" instanceId="{8386f1ec-e446-52c0-aa53-021bccc6f4dc}" lat="14.722692980" lon="-17.495069268" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.87367" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 40" instanceId="{219c151b-f7bb-55c8-b8af-b2dd9576b8fd}" lat="14.722921994" lon="-17.495209184" alt="49.580" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.70798" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 41" instanceId="{4658ae12-1710-5fd8-82c7-15783038ec71}" lat="14.722919509" lon="-17.495218209" alt="49.580" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.91604" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 42" instanceId="{78aa81c6-dff9-5bee-b188-6da406706e57}" lat="14.722879410" lon="-17.495188230" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.02300" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 43" instanceId="{75585640-ebfc-5f7e-974a-4f161dd0ab23}" lat="14.722876926" lon="-17.495197255" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.67974" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 44" instanceId="{ab53a6f5-5e1a-5fd6-af55-214936bc5ecd}" lat="14.722787571" lon="-17.495155682" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.33918" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 45" instanceId="{78b1ba47-55a7-59cd-9bda-81e06dd29be0}" lat="14.722785087" lon="-17.495164707" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.07627" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 46" instanceId="{2164516a-2a41-5f1f-9b47-96f742b0c8e1}" lat="14.722782602" lon="-17.495173731" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="169.52701" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 47" instanceId="{e252658c-3015-5c5c-89c3-d86085e9b58d}" lat="14.722722122" lon="-17.495139044" alt="57.165" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.87645" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsCentreB 48" instanceId="{82c1217e-d35e-5e91-b516-64e5cfdcc764}" lat="14.722719637" lon="-17.495148069" alt="57.165" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.69254" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 49" instanceId="{fc7c02b1-e663-5bf6-b3ad-da70455397fd}" lat="14.722634665" lon="-17.495122510" alt="60.246" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="348.12647" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 50" instanceId="{c6b982b3-dd70-5def-872f-0a77c311d9b8}" lat="14.722584327" lon="-17.495097791" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.44671" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 51" instanceId="{0c8af755-ca6b-56b3-8e1b-55904703d2ec}" lat="14.722581843" lon="-17.495106816" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="340.40938" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 52" instanceId="{3fedc2a8-6cb7-5256-9f4f-43cdc26774aa}" lat="14.722579358" lon="-17.495115840" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="342.72668" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 53" instanceId="{61be9c7d-5107-5fae-bea7-0e1800dc1a75}" lat="14.722495032" lon="-17.495071969" alt="65.816" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="335.04634" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 54" instanceId="{96d964d7-2816-54c7-97c9-00839e0e69d6}" lat="14.722492547" lon="-17.495080994" alt="65.816" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.04723" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 55" instanceId="{2082e9a6-6133-59e5-b1d2-1a2fd0c4a51c}" lat="14.722420784" lon="-17.495055356" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.26405" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 56" instanceId="{76fedd8c-757c-5649-904d-f109b13152c2}" lat="14.722418300" lon="-17.495064381" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="348.65058" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautB 57" instanceId="{2198c0e5-8651-559c-a65f-b5c4b6ce353b}" lat="14.722415815" lon="-17.495073405" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="339.82168" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 58" instanceId="{d9c6ebdb-dd2c-56fd-a387-42127338fa69}" lat="14.722622601" lon="-17.495070534" alt="61.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.86347" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 59" instanceId="{e4cad4fb-c46f-58f8-8ab1-e28a26f72526}" lat="14.722625086" lon="-17.495061509" alt="61.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.76472" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 60" instanceId="{4a0b3701-66c7-5e6b-9cae-6dd324ef2877}" lat="14.722567655" lon="-17.495062553" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.76523" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 61" instanceId="{a9ccb984-232d-5808-954b-4b6aa7ea3c48}" lat="14.722570139" lon="-17.495053529" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="170.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 62" instanceId="{47bef738-c9cf-5262-ac69-63e995c07511}" lat="14.722572624" lon="-17.495044504" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.03049" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 63" instanceId="{a816acc9-dc3d-57d1-9db6-7c231c40823b}" lat="14.722523535" lon="-17.495048269" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.28393" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 64" instanceId="{c52545cd-1bcb-5d91-ae7d-e36cd09b5d6c}" lat="14.722526020" lon="-17.495039244" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.63960" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 65" instanceId="{8d4d6813-bc8f-5d7c-8930-513f6b8126fc}" lat="14.722469738" lon="-17.495036113" alt="67.239" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.24668" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar GradinsHautA 66" instanceId="{c601157a-487e-5ce0-aee6-b4d5685fc217}" lat="14.722472223" lon="-17.495027088" alt="67.239" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.96749" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 67" instanceId="{abcb6fd9-bc8f-5ca2-bf7b-e65636d977af}" lat="14.723251047" lon="-17.495622603" alt="35.915" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="222.23516" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 68" instanceId="{2e8df718-1ac1-569e-a32f-84d9ff300530}" lat="14.723242662" lon="-17.495644871" alt="35.948" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="213.11209" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 69" instanceId="{40ec662d-be09-5c7e-b13f-ea3a4ded2a1e}" lat="14.723240202" lon="-17.495668475" alt="35.889" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="193.78986" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 70" instanceId="{9e80febc-ee42-5ed8-9197-91a20d263c5a}" lat="14.723229938" lon="-17.495689039" alt="35.966" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="170.43874" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 71" instanceId="{b40d7fae-066c-5855-819f-61b25d0de5f7}" lat="14.723227426" lon="-17.495711469" alt="35.903" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="143.93881" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 72" instanceId="{90abf4e0-3d82-5b05-b40e-22101ad2bb22}" lat="14.723275044" lon="-17.495603329" alt="35.651" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="221.12807" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 73" instanceId="{8880ba0d-be0a-5c33-a0ac-ac2407a8d03a}" lat="14.723269016" lon="-17.495639213" alt="35.586" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="206.95796" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 74" instanceId="{02dbcc2e-4707-5152-831b-c3d06a33999d}" lat="14.723264492" lon="-17.495661445" alt="35.562" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.40767" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 75" instanceId="{d8651653-e387-5bc7-a1bf-869930eff526}" lat="14.723254893" lon="-17.495684711" alt="35.618" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="177.52291" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 76" instanceId="{08637d95-ed11-58d9-a382-9b73ac17bdde}" lat="14.723251048" lon="-17.495710615" alt="35.561" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.07517" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 77" instanceId="{87145b60-d42a-5a24-a52f-7ba8a33287f2}" lat="14.723291859" lon="-17.495624815" alt="35.310" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="207.99498" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 78" instanceId="{f5972a29-9629-5bf0-a5b2-4532142ac062}" lat="14.723289739" lon="-17.495650254" alt="35.238" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.70255" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 79" instanceId="{a1001f86-a78c-5dff-b833-264c2b190788}" lat="14.723279474" lon="-17.495675257" alt="35.288" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="183.92155" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 80" instanceId="{55b1d265-957e-5dd9-914c-ca82f67d52e6}" lat="14.723272530" lon="-17.495702865" alt="35.287" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.37026" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 81" instanceId="{640a9f13-422c-5e4c-a81b-617b5c7eb3c1}" lat="14.723267189" lon="-17.495726018" alt="35.263" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="151.53676" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 82" instanceId="{f3a60035-16e0-53ac-a6b7-fc2b9b7da8ce}" lat="14.723314342" lon="-17.495620251" alt="34.999" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="205.28167" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 83" instanceId="{36029493-4ce6-5470-9a07-066816e251d3}" lat="14.723310702" lon="-17.495643705" alt="34.958" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.73829" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 84" instanceId="{11509046-8595-5693-8b5c-420962f70d95}" lat="14.723301381" lon="-17.495668692" alt="34.994" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="186.36386" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 85" instanceId="{d857e4a9-b948-5cf1-9e22-e43fd82d1561}" lat="14.723289523" lon="-17.495721314" alt="34.956" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.27775" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 86" instanceId="{7e572a1d-a035-54f7-9b8e-646991dda2f5}" lat="14.722319908" lon="-17.494946669" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="204.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 87" instanceId="{50bbb6b7-5ee7-5255-a0a3-101c55df9e36}" lat="14.722326065" lon="-17.494975479" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="272.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 88" instanceId="{bc8183e9-e924-5892-8356-3d3a40c05399}" lat="14.722276113" lon="-17.495054569" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 89" instanceId="{df125f9f-efdf-5cbb-a6a7-ee02a673cca8}" lat="14.722256575" lon="-17.495084596" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="309.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 90" instanceId="{48f3d4e0-3933-5d3d-b5dc-6796298acce4}" lat="14.722165026" lon="-17.494772341" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="268.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 91" instanceId="{b709d45f-83b9-5e02-9de0-99424bef344a}" lat="14.722132913" lon="-17.495127788" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="247.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 92" instanceId="{268cd09b-7560-5983-8705-2ae934f71f0e}" lat="14.722081506" lon="-17.495123463" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="175.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 93" instanceId="{790f79ab-9210-576d-b402-9e122bff4a97}" lat="14.722135972" lon="-17.494747272" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="272.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 94" instanceId="{15f4d381-ef3c-51f7-a7ae-bf4719672656}" lat="14.722073784" lon="-17.494759930" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="290.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 95" instanceId="{b68f0b05-132c-5e70-af58-260d7139e258}" lat="14.722007646" lon="-17.494801093" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="312.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 96" instanceId="{446f71a5-dfe9-5769-a167-5aa91c1c09b4}" lat="14.721942176" lon="-17.494934288" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="354.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 97" instanceId="{c0db7c79-9d04-5017-9a23-0284167b9340}" lat="14.721946499" lon="-17.495002867" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="13.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 98" instanceId="{1a89e2c1-8ad5-55c5-8137-a79ced307aee}" lat="14.722022405" lon="-17.495122024" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="53.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 99" instanceId="{555c36ff-d3eb-5692-8a95-8b371afb9c33}" lat="14.722085221" lon="-17.495154618" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="73.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 100" instanceId="{de9bdfda-455f-5884-8c3b-ff25ed598906}" lat="14.722151566" lon="-17.495163344" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="92.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 101" instanceId="{5c2afb3e-c7f3-5bb6-a467-59364a8d19ba}" lat="14.722217062" lon="-17.495149402" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="111.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 102" instanceId="{cee71765-f39a-52fc-8713-687101807d6a}" lat="14.722274571" lon="-17.495114310" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="130.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 103" instanceId="{aab4105b-e02e-55b1-a9e2-3448f4a0c2d3}" lat="14.722344323" lon="-17.494925595" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="188.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 104" instanceId="{8889149c-4b7c-5fc8-b184-78d4459ce391}" lat="14.723758416" lon="-17.495075562" alt="32.361" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="148.54675" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 105" instanceId="{8fdff021-ba30-5319-9404-24f111d1c67d}" lat="14.723710050" lon="-17.495187547" alt="32.762" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.61262" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 106" instanceId="{ae2abcb0-651d-5ca4-b6e1-5b4064fb467e}" lat="14.723691120" lon="-17.495245893" alt="32.947" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.81968" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 107" instanceId="{b3dbb718-505f-58cc-b2d4-8858252c4343}" lat="14.723660828" lon="-17.495363803" alt="33.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.06503" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 108" instanceId="{59e1ec48-ed32-5e31-8f44-ffc55d9a31d1}" lat="14.723647074" lon="-17.495423425" alt="33.117" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.99955" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 109" instanceId="{5f3ab193-0a79-5f59-9245-b5544b24668f}" lat="14.723630498" lon="-17.495544594" alt="33.197" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="181.27419" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 110" instanceId="{fad3b512-f37a-5ace-9b1e-ec49fe843b5d}" lat="14.723643482" lon="-17.495605638" alt="33.292" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="199.15054" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 111" instanceId="{c42be687-fad3-53fc-89ba-c23af65c8bcf}" lat="14.723684728" lon="-17.495722518" alt="33.431" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="202.10470" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 112" instanceId="{7ae99002-33b4-5dfb-be7e-711861ad78ac}" lat="14.723704301" lon="-17.495779061" alt="33.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.88920" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 113" instanceId="{1c8cbb01-7bae-5395-9264-7c90ad0d816a}" lat="14.723714112" lon="-17.495895787" alt="33.722" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.82437" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 114" instanceId="{4e45dfb5-5419-5530-91bf-1fea5c91377a}" lat="14.723693236" lon="-17.495951057" alt="33.896" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="152.12231" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 115" instanceId="{329ab23f-e7ae-5152-a222-105f3df20e72}" lat="14.723608611" lon="-17.496029396" alt="34.316" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="116.15769" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 116" instanceId="{dd19d29c-8e23-5b5f-9a85-19ef3e5e8913}" lat="14.723554386" lon="-17.496048666" alt="34.470" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="103.58634" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Baobabs banc 117" instanceId="{acadeaa5-3f3d-5408-a2f5-5164f61c9ec7}" lat="14.723440235" lon="-17.496046582" alt="34.626" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="80.05432" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar theatre sound clock" instanceId="{b3b3ee1e-07fd-536d-b077-10dd49b5b8f4}" lat="14.723195711" lon="-17.495684061" alt="42.075" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <WorldScript objectFile="scenarii\DevinciDakar\DakarMatchClock.spb" />
+  </SceneryObject>
+  <LandmarkLocation instanceId="{048ed4e8-86c7-54db-868f-5de1f25dcdb1}" name="Monument de la Renaissance africaine" displayName="Monument de la Renaissance africaine" type="POI" lat="14.722143769" lon="-17.494955308" alt="121.0" offset="0" />
+  <Airport country="Senegal" city="Dakar" name="Dakar Renaissance - Corniche" ident="DKR1" lat="14.723505655" lon="-17.495351122" alt="33.110" magvar="0" airportTestRadius="40" applyFlatten="FALSE" trafficScalar="0.01" closed="FALSE">
+    <Helipad lat="14.723505655" lon="-17.495351122" alt="33.110" heading="164.205272" displayName="Corniche H1" surface="ASPHALT" type="NONE" length="8" width="8" closed="FALSE" transparent="TRUE" isRunway="FALSE" />
+    <Start lat="14.723505655" lon="-17.495351122" alt="33.110" heading="164.205272" type="HELIPAD" number="1" designator="NONE" />
+  </Airport>
+  <ExclusionRectangle displayName="Mamelles gallery" latitudeMinimum="14.723246768" longitudeMinimum="-17.502397869" latitudeMaximum="14.724331308" longitudeMaximum="-17.501237130" excludeGenericBuildingObjects="TRUE" excludeTreeObjects="TRUE" excludeLibraryObjects="TRUE" excludeSimPropContainer="TRUE" />
+  <Polygon version="1.0" displayName="Phare des Mamelles" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{5e8cbf76-1b16-5860-b997-5316cfceae2b}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0" />
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0" />
+    <Vertex lat="14.723246768" lon="-17.502397869" />
+    <Vertex lat="14.723246768" lon="-17.501237130" />
+    <Vertex lat="14.724331308" lon="-17.501237130" />
+    <Vertex lat="14.724331308" lon="-17.502397869" />
+  </Polygon>
+  <Polygon version="1.0" displayName="Parvis des baobabs" altitude="0.000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{db759383-23b0-569f-a139-c95a912ebf13}" />
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1" />
+    <Attribute name="ExcludeOSMBuildings" guid="{F3C2635D-9F2F-458F-8663-90B3837BED09}" type="UINT8" value="1" />
+    <Attribute name="ExcludeMSBuildings" guid="{F78A3074-8AD5-4B8B-92C4-C1C948BB7AA5}" type="UINT8" value="1" />
+    <Vertex lat="14.723358847" lon="-17.496051526" />
+    <Vertex lat="14.723676272" lon="-17.496143781" />
+    <Vertex lat="14.723969015" lon="-17.495080480" />
+    <Vertex lat="14.723651589" lon="-17.494988224" />
+  </Polygon>
+  <LandmarkLocation instanceId="{8b719f30-0a24-5f61-8b2e-5c47cd005dcb}" name="Phare des Mamelles" displayName="Phare des Mamelles" type="POI" lat="14.72378" lon="-17.50185" alt="120" offset="0" />
+</FSData>

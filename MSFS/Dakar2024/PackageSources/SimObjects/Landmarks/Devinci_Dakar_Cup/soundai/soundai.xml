@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SoundInfo Version="0.1">
+  <SimVarSounds>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_01" FileName="SENMAR00" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_02" FileName="SENMAR01" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="1.5" UpperBound="2.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_03" FileName="SENMAR02" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="2.5" UpperBound="3.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_04" FileName="SENMAR03" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="3.5" UpperBound="4.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_05" FileName="SENMAR04" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="4.5" UpperBound="5.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_06" FileName="SENMAR05" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="5.5" UpperBound="6.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_07" FileName="SENMAR06" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="6.5" UpperBound="7.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_08" FileName="SENMAR07" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="7.5" UpperBound="8.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_09" FileName="SENMAR08" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="8.5" UpperBound="9.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_10" FileName="SENMAR09" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="9.5" UpperBound="10.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_11" FileName="SENMAR10" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="10.5" UpperBound="11.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_12" FileName="SENMAR11" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="11.5" UpperBound="12.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_13" FileName="SENMAR12" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="12.5" UpperBound="13.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_14" FileName="SENMAR13" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="13.5" UpperBound="14.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_15" FileName="SENMAR14" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="14.5" UpperBound="15.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_16" FileName="SENMAR15" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="15.5" UpperBound="16.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_17" FileName="SENMAR16" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="16.5" UpperBound="17.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_18" FileName="SENMAR17" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="17.5" UpperBound="18.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_19" FileName="SENMAR18" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="18.5" UpperBound="19.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_20" FileName="SENMAR19" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="19.5" UpperBound="20.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_21" FileName="SENMAR20" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="20.5" UpperBound="21.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_22" FileName="SENMAR21" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="21.5" UpperBound="22.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_23" FileName="SENMAR22" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="22.5" UpperBound="23.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_24" FileName="SENMAR23" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="23.5" UpperBound="24.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_25" FileName="SENMAR24" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="24.5" UpperBound="25.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_26" FileName="SENMAR25" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="25.5" UpperBound="26.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_27" FileName="SENMAR26" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="26.5" UpperBound="27.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_28" FileName="SENMAR27" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="27.5" UpperBound="28.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_29" FileName="SENMAR28" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="28.5" UpperBound="29.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_30" FileName="SENMAR29" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="29.5" UpperBound="30.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_31" FileName="SENMAR30" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="30.5" UpperBound="31.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_32" FileName="SENMAR31" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="31.5" UpperBound="32.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_33" FileName="SENMAR32" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="32.5" UpperBound="33.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_34" FileName="SENMAR33" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="33.5" UpperBound="34.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_35" FileName="SENMAR34" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="34.5" UpperBound="35.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_36" FileName="SENMAR35" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="35.5" UpperBound="36.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_37" FileName="SENMAR36" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="36.5" UpperBound="37.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_38" FileName="SENMAR37" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="37.5" UpperBound="38.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_39" FileName="SENMAR38" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="38.5" UpperBound="39.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_40" FileName="SENMAR39" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="39.5" UpperBound="40.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_41" FileName="SENMAR40" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="40.5" UpperBound="41.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_42" FileName="SENMAR41" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="41.5" UpperBound="42.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_43" FileName="SENMAR42" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="42.5" UpperBound="43.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_44" FileName="SENMAR43" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="43.5" UpperBound="44.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_45" FileName="SENMAR44" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="44.5" UpperBound="45.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_46" FileName="SENMAR45" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="45.5" UpperBound="46.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_47" FileName="SENMAR46" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="46.5" UpperBound="47.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_48" FileName="SENMAR47" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="47.5" UpperBound="48.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_49" FileName="SENMAR48" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="48.5" UpperBound="49.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_50" FileName="SENMAR49" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="49.5" UpperBound="50.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_51" FileName="SENMAR50" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="50.5" UpperBound="51.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_52" FileName="SENMAR51" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="51.5" UpperBound="52.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_53" FileName="SENMAR52" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="52.5" UpperBound="53.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_54" FileName="SENMAR53" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="53.5" UpperBound="54.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_55" FileName="SENMAR54" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="54.5" UpperBound="55.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_56" FileName="SENMAR55" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="55.5" UpperBound="56.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_57" FileName="SENMAR56" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="56.5" UpperBound="57.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_58" FileName="SENMAR57" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="57.5" UpperBound="58.5" />
+    </Sound>
+    <Sound WwiseData="false" WwiseEvent="custom_sound_59" FileName="SENMAR58" LocalVar="DEVINCI_OUAKAM_MATCH" Continuous="true" NodeName="TerangaPA" ViewPoint="All" FullScaleDistance="36">
+      <Range LowerBound="58.5" UpperBound="59.5" />
+    </Sound>
+  </SimVarSounds>
+</SoundInfo>

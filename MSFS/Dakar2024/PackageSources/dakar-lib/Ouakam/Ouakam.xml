@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{94c70e31-8a88-5a67-9cb6-194216824f57}" version="1.1">
+  <LODS>
+    <LOD minSize="37" ModelFile="Ouakam_LOD0.gltf" />
+    <LOD minSize="16" ModelFile="Ouakam_LOD1.gltf" />
+    <LOD minSize="7" ModelFile="Ouakam_LOD2.gltf" />
+    <LOD minSize="2.4" ModelFile="Ouakam_LOD3.gltf" />
+    <LOD minSize="0" ModelFile="Ouakam_LOD4.gltf" />
+  </LODS>
+</ModelInfo>

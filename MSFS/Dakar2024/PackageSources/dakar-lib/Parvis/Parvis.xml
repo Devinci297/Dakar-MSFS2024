@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{cfb60785-9ee0-5af5-b8b8-1faf1d555ca8}" version="1.1">
+  <LODS>
+    <LOD minSize="21" ModelFile="Parvis_LOD0.gltf" />
+    <LOD minSize="11" ModelFile="Parvis_LOD1.gltf" />
+    <LOD minSize="4" ModelFile="Parvis_LOD2.gltf" />
+    <LOD minSize="0" ModelFile="Parvis_LOD3.gltf" />
+  </LODS>
+</ModelInfo>

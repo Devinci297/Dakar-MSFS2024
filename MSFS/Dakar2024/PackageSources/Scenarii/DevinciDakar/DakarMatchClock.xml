@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SimBase.Document Type="MissionFile" version="1,0" id="{2a87bdba-f5a2-5412-95f6-684fb0c45f08}">
+  <Title>DakarMatchClock</Title>
+  <Filename>DakarMatchClock.xml</Filename>
+  <WorldBase.Flight>
+    <SimMission.Calculator InstanceId="{72958c0a-a7b2-5cd9-a7bf-626607508b72}" id="DakarProgramme">
+      <CalculatorActions>
+        <CalculatorAction>
+          <CalculatorFormula>(E:ZULU TIME, seconds) 177 % 3 / int 1 + (&gt;L:DEVINCI_OUAKAM_MATCH, Number)</CalculatorFormula>
+        </CalculatorAction>
+      </CalculatorActions>
+    </SimMission.Calculator>
+  </WorldBase.Flight>
+</SimBase.Document>

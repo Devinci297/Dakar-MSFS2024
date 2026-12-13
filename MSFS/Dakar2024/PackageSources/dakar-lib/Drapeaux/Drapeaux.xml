@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{c2f7f9e4-8542-5032-b120-a230b4a958fc}" version="1.1">
+  <LODS>
+    <LOD minSize="29" ModelFile="Drapeaux_LOD0.gltf" />
+    <LOD minSize="9" ModelFile="Drapeaux_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="Drapeaux_LOD2.gltf" />
+  </LODS>
+  <Animation name="AtlanticWind" guid="3be61630-40b6-5015-b1ba-ba9a27180cc6" type="Standard" typeParam="AutoPlay" />
+</ModelInfo>
