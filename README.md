@@ -1,6 +1,6 @@
 # Dakar · Microsoft Flight Simulator 2024
 
-[Download version 1.17.0](https://github.com/Devinci297/Dakar-MSFS2024/releases/download/v1.17.0/Dakar-MSFS2024-1.17.0.zip) · [Release notes](https://github.com/Devinci297/Dakar-MSFS2024/releases/tag/v1.17.0) · [Credits](CREDITS.txt)
+[Download version 1.17.1](https://github.com/Devinci297/Dakar-MSFS2024/releases/download/v1.17.1/Dakar-MSFS2024-1.17.1.zip) · [Release notes](https://github.com/Devinci297/Dakar-MSFS2024/releases/tag/v1.17.1) · [Credits](CREDITS.txt)
 
 ![The African Renaissance Monument above the summit terrace](gallery/01-Monument.png)
 
@@ -8,8 +8,8 @@ Fly over Ouakam on the western edge of Dakar. Follow the flags down from the Afr
 
 ## Installation
 
-1. Download **Dakar-MSFS2024-1.17.0.zip** from the release assets. GitHub’s automatic source archives do not contain the compiled scenery.
-2. Extract **devinci-landmark-dakar** to your MSFS 2024 Community folder. Both `manifest.json` and `layout.json` belong directly inside that folder.
+1. Download **Dakar-MSFS2024-1.17.1.zip** from the release assets. GitHub’s automatic source archives do not contain the compiled scenery.
+2. Close MSFS and move any older copy of this package outside Community. Extract **devinci-landmark-dakar** to your MSFS 2024 Community folder. Both `manifest.json` and `layout.json` belong directly inside that folder.
 3. Restart the simulator. Search for **DKR1**, a fictional helicopter start facing the monument, or fly to **14.722144, -17.494955**.
 
 Requires MSFS 2024 version 1.9.36 or later. The match playback and commentary are included.
@@ -24,7 +24,7 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 ## Working with the SDK project
 
-The [published scenery](https://www.devinci-design.com/products/dakar-african-renaissance-monument-msfs2024) uses the verified **1.17.0** package. The `v1.17.0` tag documents that download. The SDK project on `main` tracks **1.17.1** development, including changes to the bridge. Those changes still need a simulator build and flight check.
+The [published scenery](https://www.devinci-design.com/products/dakar-african-renaissance-monument-msfs2024) and the [v1.17.1 SDK project](https://github.com/Devinci297/Dakar-MSFS2024/tree/v1.17.1/MSFS/Dakar2024) include the revised bridge supports and stone embankments on Avenue Cheikh Anta Diop.
 
 Install Git LFS before cloning. The match uses 95 texture sheets stored in LFS.
 

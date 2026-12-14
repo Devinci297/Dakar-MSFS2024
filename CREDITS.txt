@@ -1,5 +1,5 @@
 Monument de la Renaissance africaine | Ouakam, Dakar
-Devinci | MSFS 2024 | Version 1.17.0
+Devinci | MSFS 2024 | Version 1.17.1
 Based on the user's photos and the revised first Tripo sculpture.
 Meva tower, summit facilities and furniture interpreted from user-supplied street and aerial views.
 Posed legs adapted from MakeHuman (CC0). https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md
@@ -21,7 +21,7 @@ EGM96 reference grid, NGA via https://cdn.proj.org/us_nga_egm96_15.tif
 DKR1 is a fictional simulator-only helicopter start on the road facing the monument.
 The optional local Teranga player uses MSFS camera coordinates and Zulu time.
 Flags use flag-icons 7.8.0 from https://github.com/lipis/flag-icons
-Local screen programme and audio supplied by the user (sen-mar2.mp4). No broadcast redistribution rights granted.
+Screen programme and commentary included with permission from the uploader. No separate redistribution rights granted.
 The MIT License (MIT)
 
 Copyright (c) 2013 Panayiotis Lipiridis
@@ -43,4 +43,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
