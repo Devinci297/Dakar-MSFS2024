@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestWaiting_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestWaiting_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestWaiting_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestWaiting" guid="{428bedc2-7a51-5d38-b461-943078ae8083}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

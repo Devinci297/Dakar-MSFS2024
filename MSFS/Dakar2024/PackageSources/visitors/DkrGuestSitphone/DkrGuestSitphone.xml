@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestSitphone_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestSitphone_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestSitphone_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestSitphone" guid="{18bd73dc-0b0e-58a9-b1dc-e8511d90e450}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestTourist_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestTourist_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestTourist_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestTourist" guid="{007ca52d-1dbb-58eb-be64-ec3928ed61d3}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

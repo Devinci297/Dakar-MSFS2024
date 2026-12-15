@@ -11,7 +11,7 @@ if not __debug__:
 from PIL import Image
 
 out={};textures=set();models={};lights=set()
-for xml in sorted(lib.glob('*/*.xml')):
+for xml in sorted([*lib.glob('*/*.xml'), *(src/'visitors').glob('*/*.xml')]):
  m=ET.parse(xml).getroot();stats=[];previous=1000;units=None;models[m.get('guid')]=xml.stem
  for lod in m.find('LODS'):
   q=float(lod.get('minSize'));assert q<previous;previous=q
@@ -38,6 +38,16 @@ for xml in sorted(lib.glob('*/*.xml')):
   assert units==ls,xml.stem
   for n in ls:
    assert n['extensions']['ASOBO_street_light']['day_night_cycle'];lights.add(n['name'])
+  if xml.stem.startswith('DkrGuest'):
+   assert len(j['skins'])==1 and len(j['animations'])==1
+   anim=j['animations'][0]
+   assert anim['name']==m.find('Animation').get('name')==xml.stem
+   assert len(anim['channels'])==159
+   assert any(np.ptp(read(s['output']),axis=0).max()>.001 for s in anim['samplers'])
+  if xml.stem in ('DkrVoirie','DkrViaduc'):
+   assert len(ls)==(77 if xml.stem=='DkrVoirie' else 0)
+   roads={a['name'] for a in j['materials'] if 'Road' in a.get('extensions',{}).get('ASOBO_tags',{}).get('tags',[])}
+   assert roads==({'Bitume'} if xml.stem=='DkrViaduc' else {'Bitume','Stationnement'})
   if xml.stem=='Drapeaux' and not stats:
    anim=j['animations'][0];assert len(anim['channels'])==54
    for sm in anim['samplers']:
@@ -74,7 +84,7 @@ for xml in sorted(lib.glob('*/*.xml')):
  assert q==0;out[xml.stem]=stats
 scene=ET.parse(src/'scene'/'ouakam.xml').getroot()
 assert set(x.get('name') for x in scene.iter('LibraryObject'))==set(models)
-assert len(lights)==172 and len(textures)==49,(len(lights),len(textures))
+assert len(lights)==172 and len(textures)==94 and len(models)==23,(len(lights),len(textures))
 print('Source validation passed',len(models),sum(len(x) for x in out.values()),len(lights),len(textures))
 
 sheets = list((src/'SimObjects/Landmarks/Devinci_Dakar_Cup/texture').glob('*.png'))

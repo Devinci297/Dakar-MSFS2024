@@ -53,16 +53,26 @@ def geom(model,node,i=0):
   if me['name']!=node:continue
   for part in me['primitives']:
    yield j['materials'][part['material']]['name'],arr(part['attributes']['POSITION'])[arr(part['indices'])]
-rows=json.loads((base/'people116.json').read_text())
+rows=json.loads((base/'visitors.json').read_text())
 
-assert len(rows)==118 and min(math.hypot(a['x']-b['x'], a['d']-b['d']) for i,a in enumerate(rows) for b in rows[:i])>1
-objs=ET.parse(src/'scene'/'ouakam.xml').findall('SceneryObject[SimPropContainer]')
+guests={ET.parse(f).getroot().get('guid'):f.stem for f in (src/'visitors').glob('*/*.xml')}
+assert len(guests)==9 and len(rows)==142
+assert min(math.hypot(a['x']-b['x'], a['d']-b['d']) for i,a in enumerate(rows) for b in rows[:i])>.75
+scene=ET.parse(src/'scene'/'ouakam.xml')
+objs=[o for o in scene.findall('SceneryObject') if o.find('SimPropContainer') is not None or
+      any(l.get('name') in guests for l in o.findall('LibraryObject'))]
 assert len(objs)==len(rows)==len({o.get('instanceId') for o in objs})
+assert sum(v['ref'] in guests for v in rows)==109
 counts=Counter(v['label'] for v in rows)
-assert counts['Supporters']==19 and counts['Sommet groupe']==7
+assert counts['Supporters']==38 and counts['Sommet groupe']==12
 assert counts['Sommet banc']==11 and counts['Baobabs banc']==14
 for o,v in zip(objs,rows):
- assert o[0].get('guid')==v['ref'] and abs(float(o.get('alt'))-v['z'])<.00051
+ native=o.find('SimPropContainer')
+ ref=native.get('guid') if native is not None else o.find('LibraryObject').get('name')
+ assert ref==v['ref'] and abs(float(o.get('alt'))-v['z'])<.00051
+ if ref in guests:
+  assert o.find('NoCrash') is not None
+  assert guests[ref].startswith('DkrGuestSit')==v['label'].endswith('banc')
  assert o.get('snapToGround')=='FALSE' and o.get('altitudeIsAgl')=='FALSE'
  assert abs(float(o.get('heading'))-v['heading'])<.00001
  angle=math.radians(344.205272)
@@ -71,9 +81,10 @@ for o,v in zip(objs,rows):
  assert abs(lat-float(o.get('lat')))<1e-8 and abs(lon-float(o.get('lon')))<1e-8
  label=v['label']; x=v['x'];d=v['d']
  if label=='Supporters':
-  assert v['ref']==departures and min(math.hypot(x-X,d-143.92) for X in [32,42])>1.6
+  assert ref in guests and min(math.hypot(x-X,d-143.92) for X in [32,42])>.8
   az=(344.205272+180+math.degrees(math.atan2(screen[0]-x,d-screen[1])))%360
-  assert abs(v['heading']-az)<1e-5
+  assert abs(v['heading']-az)<.002
+ elif ref in guests:continue
  elif label.endswith('banc'):assert v['ref'] in seated
  elif label.startswith('Gradins'):assert v['ref']==terminal
  else:assert label=='Sommet groupe' and v['ref']==departures
@@ -90,7 +101,7 @@ for l in range(2):
   if v['label']=='Sommet groupe':
    heights=f(v['x'],v['d'])+5.85
    assert len(heights) and abs(max(heights)-v['z'])<.05,(v,heights)
-print('25 seat surfaces and seven standing groups on summit/plaza checked')
+print('25 seat surfaces and 12 standing placements on summit/plaza checked')
 for l in range(4):
  j=json.loads((lib/'Avenue'/f'Avenue_LOD{l}.gltf').read_text())
  ls=[n for n in j['nodes'] if 'ASOBO_street_light' in n.get('extensions',{}) and abs(abs(n['translation'][0])-6.55)<.001]

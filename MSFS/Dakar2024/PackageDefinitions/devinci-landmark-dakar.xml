@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<AssetPackage Version="1.17.1">
+<AssetPackage Version="1.17.2">
   <PackageOrderHint>CUSTOM_LOCAL_SCENERY</PackageOrderHint>
   <ItemSettings>
     <ContentType>SCENERY</ContentType>
@@ -43,6 +43,14 @@
       </Flags>
       <AssetDir>PackageSources\dakar-lib\</AssetDir>
       <OutputDir>scenery\devinci\dakar\models\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="DakarVisitors">
+      <Type>ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\visitors\</AssetDir>
+      <OutputDir>scenery\devinci\dakar\visitors\</OutputDir>
     </AssetGroup>
     <AssetGroup Name="DakarPlacement">
       <Type>BGL</Type>

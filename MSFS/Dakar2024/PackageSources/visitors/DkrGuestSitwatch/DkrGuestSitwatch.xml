@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestSitwatch_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestSitwatch_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestSitwatch_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestSitwatch" guid="{66177a9c-d369-5ab5-bbce-9a8f79ce8fb3}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

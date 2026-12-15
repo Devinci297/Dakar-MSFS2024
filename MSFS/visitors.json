@@ -1,0 +1,1138 @@
+[
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -1.755058,
+  "d": 129.514022,
+  "z": 36.602,
+  "heading": 349.67416
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -2.765105,
+  "d": 129.514052,
+  "z": 36.602,
+  "heading": 340.35976
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -2.761712,
+  "d": 125.769981,
+  "z": 38.025,
+  "heading": 338.56576
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -3.771655,
+  "d": 125.77004,
+  "z": 38.025,
+  "heading": 344.41408
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -4.781672,
+  "d": 125.769964,
+  "z": 38.025,
+  "heading": 338.12581
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -3.576194,
+  "d": 123.430025,
+  "z": 38.914,
+  "heading": 174.97763
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -4.586107,
+  "d": 123.429978,
+  "z": 38.914,
+  "heading": 166.59388
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -5.596154,
+  "d": 123.430008,
+  "z": 38.914,
+  "heading": 165.00023
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -2.157559,
+  "d": 117.845983,
+  "z": 40.394,
+  "heading": 160.00659
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -2.86287,
+  "d": 112.69798,
+  "z": 42.35,
+  "heading": 341.19294
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -3.872917,
+  "d": 112.69801,
+  "z": 42.35,
+  "heading": 352.04097
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -4.88283,
+  "d": 112.697963,
+  "z": 42.35,
+  "heading": 337.46526
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -3.467528,
+  "d": 109.890044,
+  "z": 43.417,
+  "heading": 335.70375
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -4.477545,
+  "d": 109.889967,
+  "z": 43.417,
+  "heading": 344.04123
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -1.34128,
+  "d": 102.901975,
+  "z": 45.432,
+  "heading": 174.29527
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": -3.064008,
+  "d": 98.221986,
+  "z": 47.21,
+  "heading": 168.05142
+ },
+ {
+  "label": "GradinsBasA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -4.074054,
+  "d": 98.222016,
+  "z": 47.21,
+  "heading": 174.94129
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 2.577373,
+  "d": 127.64201,
+  "z": 37.313,
+  "heading": 168.07073
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 3.587316,
+  "d": 127.641951,
+  "z": 37.313,
+  "heading": 167.22526
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 2.750011,
+  "d": 121.089982,
+  "z": 39.803,
+  "heading": 165.69289
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 3.760057,
+  "d": 121.089952,
+  "z": 39.803,
+  "heading": 165.2222
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 2.287304,
+  "d": 115.03804,
+  "z": 41.461,
+  "heading": 171.66038
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 3.297351,
+  "d": 115.03801,
+  "z": 41.461,
+  "heading": 156.8666
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 4.307294,
+  "d": 115.037951,
+  "z": 41.461,
+  "heading": 158.61708
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 2.62014,
+  "d": 105.241993,
+  "z": 44.543,
+  "heading": 339.2409
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 1.487198,
+  "d": 100.093992,
+  "z": 46.499,
+  "heading": 164.83268
+ },
+ {
+  "label": "GradinsBasB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 2.497111,
+  "d": 100.094039,
+  "z": 46.499,
+  "heading": 174.74722
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -1.307482,
+  "d": 93.573969,
+  "z": 48.335,
+  "heading": 158.0029
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -2.317425,
+  "d": 93.574028,
+  "z": 48.335,
+  "heading": 158.14569
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -3.327442,
+  "d": 93.573952,
+  "z": 48.335,
+  "heading": 161.9491
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -3.903647,
+  "d": 87.490019,
+  "z": 50.647,
+  "heading": 171.77186
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -2.362604,
+  "d": 80.969993,
+  "z": 52.483,
+  "heading": 162.05179
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -3.372651,
+  "d": 80.970023,
+  "z": 52.483,
+  "heading": 163.53809
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -2.922048,
+  "d": 77.225969,
+  "z": 53.906,
+  "heading": 347.73689
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -3.932095,
+  "d": 77.225999,
+  "z": 53.906,
+  "heading": 334.39827
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -3.394641,
+  "d": 69.301992,
+  "z": 56.275,
+  "heading": 155.64742
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -4.404688,
+  "d": 69.302022,
+  "z": 56.275,
+  "heading": 173.86014
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -3.976499,
+  "d": 64.153954,
+  "z": 58.231,
+  "heading": 156.38094
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -3.721513,
+  "d": 61.813988,
+  "z": 59.121,
+  "heading": 157.04962
+ },
+ {
+  "label": "GradinsCentreA",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -4.73156,
+  "d": 61.814018,
+  "z": 59.121,
+  "heading": 166.87367
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 2.869892,
+  "d": 90.298023,
+  "z": 49.58,
+  "heading": 155.70798
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 3.879938,
+  "d": 90.297993,
+  "z": 49.58,
+  "heading": 155.91604
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 1.981055,
+  "d": 85.149964,
+  "z": 51.536,
+  "heading": 160.023
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 2.991071,
+  "d": 85.150041,
+  "z": 51.536,
+  "heading": 157.67974
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 1.37421,
+  "d": 74.41796,
+  "z": 54.972,
+  "heading": 162.33918
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 2.384227,
+  "d": 74.418037,
+  "z": 54.972,
+  "heading": 162.07627
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 3.39417,
+  "d": 74.417977,
+  "z": 54.972,
+  "heading": 169.52701
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 1.621237,
+  "d": 66.962015,
+  "z": 57.165,
+  "heading": 173.87645
+ },
+ {
+  "label": "GradinsCentreB",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 2.631284,
+  "d": 66.961985,
+  "z": 57.165,
+  "heading": 158.69254
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 2.541855,
+  "d": 57.165963,
+  "z": 60.246,
+  "heading": 348.12647
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 1.4964,
+  "d": 51.081989,
+  "z": 62.557,
+  "heading": 338.44671
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 2.506417,
+  "d": 51.082065,
+  "z": 62.557,
+  "heading": 340.40938
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 3.51636,
+  "d": 51.082006,
+  "z": 62.557,
+  "heading": 342.72668
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 1.509913,
+  "d": 40.817995,
+  "z": 65.816,
+  "heading": 335.04634
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 2.51996,
+  "d": 40.817965,
+  "z": 65.816,
+  "heading": 338.04723
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 2.02453,
+  "d": 32.425968,
+  "z": 68.364,
+  "heading": 338.26405
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": 3.034546,
+  "d": 32.426044,
+  "z": 68.364,
+  "heading": 348.65058
+ },
+ {
+  "label": "GradinsHautB",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 4.044489,
+  "d": 32.425985,
+  "z": 68.364,
+  "heading": 339.82168
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -2.480773,
+  "d": 54.357992,
+  "z": 61.313,
+  "heading": 166.86347
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -3.49082,
+  "d": 54.358022,
+  "z": 61.313,
+  "heading": 159.76472
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": -1.652991,
+  "d": 48.274041,
+  "z": 63.624,
+  "heading": 168.76523
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -2.662904,
+  "d": 48.273994,
+  "z": 63.624,
+  "heading": 170.77186
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -3.672951,
+  "d": 48.274024,
+  "z": 63.624,
+  "heading": 171.03049
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": -1.804397,
+  "d": 43.15796,
+  "z": 64.927,
+  "heading": 161.28393
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": -2.814444,
+  "d": 43.15799,
+  "z": 64.927,
+  "heading": 167.6396
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}",
+  "x": -1.44385,
+  "d": 37.073962,
+  "z": 67.239,
+  "heading": 156.24668
+ },
+ {
+  "label": "GradinsHautA",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": -2.453897,
+  "d": 37.073992,
+  "z": 67.239,
+  "heading": 164.96749
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 35.297904,
+  "d": 137.449561,
+  "z": 35.915,
+  "heading": 223.77586
+ },
+ {
+  "label": "Supporters",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 36.311969,
+  "d": 137.5192,
+  "z": 35.906,
+  "heading": 220.15376
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 37.86989,
+  "d": 137.080237,
+  "z": 35.966,
+  "heading": 216.29621
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 38.877924,
+  "d": 137.092862,
+  "z": 35.964,
+  "heading": 210.98781
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 40.325217,
+  "d": 137.584246,
+  "z": 35.897,
+  "heading": 198.48388
+ },
+ {
+  "label": "Supporters",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 41.364203,
+  "d": 137.869638,
+  "z": 35.858,
+  "heading": 188.65383
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 42.82701,
+  "d": 137.240717,
+  "z": 35.953,
+  "heading": 176.05186
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 43.879534,
+  "d": 137.024452,
+  "z": 35.983,
+  "heading": 163.64982
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 45.219867,
+  "d": 137.623337,
+  "z": 35.892,
+  "heading": 149.2609
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 46.259923,
+  "d": 137.54452,
+  "z": 35.902,
+  "heading": 138.81712
+ },
+ {
+  "label": "Supporters",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": 32.590056,
+  "d": 139.317952,
+  "z": 35.668,
+  "heading": 222.73469
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 33.631035,
+  "d": 139.448328,
+  "z": 35.641,
+  "heading": 219.70418
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 36.440148,
+  "d": 139.792426,
+  "z": 35.594,
+  "heading": 209.35052
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 37.552016,
+  "d": 139.823729,
+  "z": 35.589,
+  "heading": 204.58135
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 38.909118,
+  "d": 139.927735,
+  "z": 35.575,
+  "heading": 197.52695
+ },
+ {
+  "label": "Supporters",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 39.959636,
+  "d": 140.062765,
+  "z": 35.557,
+  "heading": 191.1384
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 41.549163,
+  "d": 139.809593,
+  "z": 35.591,
+  "heading": 181.42696
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 42.658927,
+  "d": 139.867323,
+  "z": 35.592,
+  "heading": 173.19666
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 44.40658,
+  "d": 139.896675,
+  "z": 35.579,
+  "heading": 159.82466
+ },
+ {
+  "label": "Supporters",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 45.40681,
+  "d": 139.951132,
+  "z": 35.572,
+  "heading": 152.3931
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 34.242469,
+  "d": 141.71521,
+  "z": 35.33,
+  "heading": 210.15311
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 35.284659,
+  "d": 141.796599,
+  "z": 35.319,
+  "heading": 206.61211
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 36.981776,
+  "d": 142.38165,
+  "z": 35.238,
+  "heading": 198.77223
+ },
+ {
+  "label": "Supporters",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 38.050851,
+  "d": 142.32645,
+  "z": 35.246,
+  "heading": 194.52263
+ },
+ {
+  "label": "Supporters",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 39.87551,
+  "d": 142.05746,
+  "z": 35.283,
+  "heading": 186.5714
+ },
+ {
+  "label": "Supporters",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": 40.963467,
+  "d": 141.956087,
+  "z": 35.297,
+  "heading": 180.98858
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 42.960074,
+  "d": 142.295036,
+  "z": 35.259,
+  "heading": 169.27639
+ },
+ {
+  "label": "Supporters",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 43.977873,
+  "d": 142.081252,
+  "z": 35.288,
+  "heading": 163.35703
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 45.49264,
+  "d": 142.007701,
+  "z": 35.29,
+  "heading": 154.38085
+ },
+ {
+  "label": "Supporters",
+  "ref": "{a2a9851c-661e-5dda-9eab-a3649902b6b3}",
+  "x": 46.576816,
+  "d": 142.236998,
+  "z": 35.258,
+  "heading": 148.57809
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 33.141757,
+  "d": 144.184479,
+  "z": 35.0,
+  "heading": 206.51075
+ },
+ {
+  "label": "Supporters",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 34.196744,
+  "d": 144.111035,
+  "z": 35.001,
+  "heading": 203.74418
+ },
+ {
+  "label": "Supporters",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 35.648854,
+  "d": 144.235248,
+  "z": 34.984,
+  "heading": 198.95536
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 36.72331,
+  "d": 144.447076,
+  "z": 34.955,
+  "heading": 194.83253
+ },
+ {
+  "label": "Supporters",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 38.54023,
+  "d": 144.225227,
+  "z": 34.985,
+  "heading": 188.38942
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 39.569217,
+  "d": 144.098894,
+  "z": 35.002,
+  "heading": 184.2938
+ },
+ {
+  "label": "Supporters",
+  "ref": "{bd3452a8-9584-5427-bd78-b78ea6c2a91a}",
+  "x": 44.324636,
+  "d": 144.246818,
+  "z": 34.982,
+  "heading": 161.83165
+ },
+ {
+  "label": "Supporters",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 45.360178,
+  "d": 144.379796,
+  "z": 34.964,
+  "heading": 156.9287
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -6.810032,
+  "d": 18.500026,
+  "z": 71.758,
+  "heading": 254.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -5.590016,
+  "d": 18.499942,
+  "z": 71.758,
+  "heading": 74.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{5c58fe46-6b3b-4090-ba55-b649e51492a2}",
+  "x": -3.399996,
+  "d": 20.000012,
+  "z": 71.758,
+  "heading": 272.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 5.689963,
+  "d": 17.000045,
+  "z": 71.758,
+  "heading": 254.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{c98874b0-fe30-5d55-b710-8d0ed29817e1}",
+  "x": 6.909979,
+  "d": 16.99996,
+  "z": 71.758,
+  "heading": 74.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 9.390008,
+  "d": 15.800057,
+  "z": 71.758,
+  "heading": 254.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": 10.610024,
+  "d": 15.799972,
+  "z": 71.758,
+  "heading": 74.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": -20.210019,
+  "d": -3.099963,
+  "z": 71.758,
+  "heading": 254.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{f2648cd3-f261-50b2-aecd-afc410edbb86}",
+  "x": -18.990003,
+  "d": -3.100047,
+  "z": 71.758,
+  "heading": 74.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{5c58fe46-6b3b-4090-ba55-b649e51492a2}",
+  "x": 18.200009,
+  "d": 3.899969,
+  "z": 71.758,
+  "heading": 247.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}",
+  "x": 18.689996,
+  "d": -1.699997,
+  "z": 71.758,
+  "heading": 254.20527
+ },
+ {
+  "label": "Sommet groupe",
+  "ref": "{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}",
+  "x": 19.909982,
+  "d": -1.699975,
+  "z": 71.758,
+  "heading": 74.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{8213d6f1-3486-511f-8f40-c6993ea2d17c}",
+  "x": -21.322691,
+  "d": -6.928153,
+  "z": 71.774,
+  "heading": 272.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{7f27646d-6417-43df-81c7-dbe593e5dab3}",
+  "x": -18.138108,
+  "d": -13.17817,
+  "z": 71.774,
+  "heading": 290.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{a3b6cd50-4f08-5b10-982e-22c2675a1613}",
+  "x": -11.880762,
+  "d": -19.013191,
+  "z": 71.774,
+  "heading": 312.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{a3b6cd50-4f08-5b10-982e-22c2675a1613}",
+  "x": 3.893186,
+  "d": -22.079418,
+  "z": 71.774,
+  "heading": 354.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{6e1caab5-aebc-43b8-9a17-9511d950c319}",
+  "x": 10.869417,
+  "d": -19.608945,
+  "z": 71.774,
+  "heading": 13.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": 20.930881,
+  "d": -8.03459,
+  "z": 71.774,
+  "heading": 53.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": 22.416576,
+  "d": -0.391269,
+  "z": 71.774,
+  "heading": 73.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{7f27646d-6417-43df-81c7-dbe593e5dab3}",
+  "x": 21.322691,
+  "d": 6.928153,
+  "z": 71.774,
+  "heading": 92.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{8213d6f1-3486-511f-8f40-c6993ea2d17c}",
+  "x": 17.905428,
+  "d": 13.492731,
+  "z": 71.774,
+  "heading": 111.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{8213d6f1-3486-511f-8f40-c6993ea2d17c}",
+  "x": 12.537062,
+  "d": 18.586991,
+  "z": 71.774,
+  "heading": 130.20527
+ },
+ {
+  "label": "Sommet banc",
+  "ref": "{6e1caab5-aebc-43b8-9a17-9511d950c319}",
+  "x": -9.119048,
+  "d": 20.481695,
+  "z": 71.774,
+  "heading": 188.20527
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{a3b6cd50-4f08-5b10-982e-22c2675a1613}",
+  "x": -36.167006,
+  "d": 175.433716,
+  "z": 32.361,
+  "heading": 148.54675
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{6e1caab5-aebc-43b8-9a17-9511d950c319}",
+  "x": -23.106042,
+  "d": 173.566809,
+  "z": 32.762,
+  "heading": 159.61262
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": -16.489886,
+  "d": 173.26162,
+  "z": 32.947,
+  "heading": 163.81968
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": -3.359283,
+  "d": 173.492697,
+  "z": 33.121,
+  "heading": 166.06503
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{6e1caab5-aebc-43b8-9a17-9511d950c319}",
+  "x": 3.233212,
+  "d": 173.775991,
+  "z": 33.117,
+  "heading": 167.99955
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{8213d6f1-3486-511f-8f40-c6993ea2d17c}",
+  "x": 16.288441,
+  "d": 175.562917,
+  "z": 33.197,
+  "heading": 181.27419
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{8213d6f1-3486-511f-8f40-c6993ea2d17c}",
+  "x": 22.223023,
+  "d": 178.734644,
+  "z": 33.292,
+  "heading": 199.15054
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{7f27646d-6417-43df-81c7-dbe593e5dab3}",
+  "x": 33.092388,
+  "d": 186.552061,
+  "z": 33.431,
+  "heading": 202.1047
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{a3b6cd50-4f08-5b10-982e-22c2675a1613}",
+  "x": 38.362119,
+  "d": 190.293373,
+  "z": 33.499,
+  "heading": 194.8892
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{a3b6cd50-4f08-5b10-982e-22c2675a1613}",
+  "x": 50.162252,
+  "d": 194.759445,
+  "z": 33.722,
+  "heading": 163.82437
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{7f27646d-6417-43df-81c7-dbe593e5dab3}",
+  "x": 56.518268,
+  "d": 194.156904,
+  "z": 33.896,
+  "heading": 152.12231
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": 67.18471,
+  "d": 187.443318,
+  "z": 34.316,
+  "heading": 116.15769
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{4ef68b08-a1ee-5928-8d8f-2c409382e215}",
+  "x": 70.814634,
+  "d": 182.234921,
+  "z": 34.47,
+  "heading": 103.58634
+ },
+ {
+  "label": "Baobabs banc",
+  "ref": "{6e1caab5-aebc-43b8-9a17-9511d950c319}",
+  "x": 74.036558,
+  "d": 170.020366,
+  "z": 34.626,
+  "heading": 80.05432
+ }
+]

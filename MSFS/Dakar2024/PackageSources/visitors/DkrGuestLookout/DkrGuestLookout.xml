@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestLookout_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestLookout_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestLookout_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestLookout" guid="{c8891a89-f752-5963-8ad8-40325ded1ff0}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

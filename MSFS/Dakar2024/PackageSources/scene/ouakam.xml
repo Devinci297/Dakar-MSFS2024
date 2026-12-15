@@ -18,8 +18,11 @@
   <SceneryObject displayName="Dakar Palms" instanceId="{73e67dc9-072c-58d3-aea9-11a95c32971f}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <LibraryObject name="{4f1d6d04-ba26-55dc-838a-b5a4fe09b6c9}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Corniche" instanceId="{06dc25a4-1f48-5736-bd24-529f01a2291a}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <LibraryObject name="{253bf95d-b6f1-5669-b775-f44c3a664de5}" scale="1" />
+  <SceneryObject displayName="Dakar DkrVoirie" instanceId="{16264c43-0c2b-561f-9ce0-555a0cd3cd12}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{55d6bfad-840e-5dbe-a905-0103fb9b78ad}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar DkrViaduc" instanceId="{05a5a8b1-4bcc-5377-a674-604c4951370b}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <LibraryObject name="{4d6a44bd-6c15-5ea0-8cda-76a0b175c2b0}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Ouakam" instanceId="{f11a8e6e-5931-5ce4-b186-bc91d0bb6d1a}" lat="14.722143769" lon="-17.494955308" alt="65.9" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <LibraryObject name="{94c70e31-8a88-5a67-9cb6-194216824f57}" scale="1" />
@@ -1377,356 +1380,537 @@
   <SceneryObject displayName="Dakar Teranga cinema" instanceId="{14657d3d-0d4b-516a-a017-c3d2d5e4f53c}" lat="14.723195711" lon="-17.495684061" alt="42.075" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.205272" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimObject containerTitle="Devinci_Dakar_Teranga" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 0" instanceId="{3acc491f-7f02-5cd8-881d-c6c25965b41f}" lat="14.723274417" lon="-17.495266979" alt="36.602" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="349.67416" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 0 lookout" instanceId="{2c0ed139-c772-5eaa-a18c-76559307672c}" lat="14.723274417" lon="-17.495266979" alt="36.602" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="349.67416" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 1" instanceId="{b2074f63-04e8-5b4c-9f9d-efa68b47d805}" lat="14.723276902" lon="-17.495257954" alt="36.602" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="340.35976" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 2" instanceId="{820e9c69-fa4c-5ca0-aac6-6e47329040d4}" lat="14.723244333" lon="-17.495248521" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.56576" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 2 chat" instanceId="{ad0bffa7-160d-5ee1-8548-42bc331db98d}" lat="14.723244333" lon="-17.495248521" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.56576" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 3" instanceId="{4fa8e417-235f-5850-9a77-4560983de43f}" lat="14.723246818" lon="-17.495239497" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.41408" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 3 lookout" instanceId="{748ddf88-c967-58dd-a87f-88cb8a99935a}" lat="14.723246818" lon="-17.495239497" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.41408" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 4" instanceId="{ef55c081-0c1f-5608-bb45-37348a4a1daf}" lat="14.723249302" lon="-17.495230472" alt="38.025" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.12581" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 5" instanceId="{e7bc51f1-5c77-59f3-b286-627540d0e91a}" lat="14.723225987" lon="-17.495235329" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.97763" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 5 chat" instanceId="{ed436471-fc37-5fb4-bb1f-3474a445dc59}" lat="14.723225987" lon="-17.495235329" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.97763" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 6" instanceId="{e5c42b78-4cd0-5cd9-bfcd-0de2548bc40a}" lat="14.723228471" lon="-17.495226305" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.59388" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 6 lookout" instanceId="{9f873c14-4f48-5762-a7c4-98c80b5d217d}" lat="14.723228471" lon="-17.495226305" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.59388" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 7" instanceId="{391a1725-3bcd-5833-ab4e-25e7d7a6a1b1}" lat="14.723230956" lon="-17.495217280" alt="38.914" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.00023" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 8" instanceId="{157c20f9-5f4c-516a-9c36-83469452bb11}" lat="14.723173935" lon="-17.495233891" alt="40.394" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.00659" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 8 chat" instanceId="{cb097b8a-91e4-5f93-98fc-659395d3d108}" lat="14.723173935" lon="-17.495233891" alt="40.394" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.00659" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 9" instanceId="{6e48b6e4-2c97-517d-bc10-edaab357025e}" lat="14.723130900" lon="-17.495214577" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="341.19294" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 9 lookout" instanceId="{68907458-1f81-558e-8dc4-f14161437b1a}" lat="14.723130900" lon="-17.495214577" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="341.19294" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 10" instanceId="{68706f0d-1eea-58be-a603-397d57bcefd8}" lat="14.723133385" lon="-17.495205552" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="352.04097" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 11" instanceId="{b1e672a9-cd2c-53f1-8972-d43a6d845b55}" lat="14.723135869" lon="-17.495196528" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="337.46526" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 11 chat" instanceId="{f5ec2f1e-fdba-594d-9f60-0c937ea55798}" lat="14.723135869" lon="-17.495196528" alt="42.350" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="337.46526" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 12" instanceId="{b89b7f3b-a2c7-5c81-9562-f7c4b3e16563}" lat="14.723107968" lon="-17.495202077" alt="43.417" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="335.70375" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 12 lookout" instanceId="{b1a3dabd-bf83-5203-b8e0-252a21c5e2e3}" lat="14.723107968" lon="-17.495202077" alt="43.417" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="335.70375" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 13" instanceId="{ab6966b3-eb97-5a17-b895-fcc82ce95657}" lat="14.723110452" lon="-17.495193052" alt="43.417" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="344.04123" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 14" instanceId="{0180d4c5-9a98-56b9-bbad-d326d8c9fe56}" lat="14.723041965" lon="-17.495203413" alt="45.432" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.29527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 14 chat" instanceId="{711f881a-4b72-582f-bcfc-adaa0edaf374}" lat="14.723041965" lon="-17.495203413" alt="45.432" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.29527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasA 15" instanceId="{934ddd8f-993c-5f64-859d-a9e544927834}" lat="14.723005503" lon="-17.495176191" alt="47.210" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.05142" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasA 15 lookout" instanceId="{5d270637-d07e-52af-b782-27155e5d07b4}" lat="14.723005503" lon="-17.495176191" alt="47.210" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.05142" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasA 16" instanceId="{d8695d17-95a8-5311-84ec-9fd15c418a34}" lat="14.723007988" lon="-17.495167166" alt="47.210" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.94129" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 17" instanceId="{94dfc9b6-1d93-5efc-a6b0-638f9896db5f}" lat="14.723247479" lon="-17.495300959" alt="37.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.07073" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 17 welcome" instanceId="{e8ee3e6e-4ec3-53aa-8923-aeff655d88a7}" lat="14.723247479" lon="-17.495300959" alt="37.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.07073" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasB 18" instanceId="{79bafa6a-785b-5c5a-ac6f-d9075087ffb7}" lat="14.723244994" lon="-17.495309983" alt="37.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.22526" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 19" instanceId="{9c050215-144d-59e4-920f-323561b1f039}" lat="14.723190074" lon="-17.495285941" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.69289" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 19 business" instanceId="{4dbb9222-0d0f-529f-b9ef-06a09cc04a3f}" lat="14.723190074" lon="-17.495285941" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.69289" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 20" instanceId="{27942079-872a-5d7b-89d9-680551b4b7fe}" lat="14.723187589" lon="-17.495294966" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.22220" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 20 welcome" instanceId="{c00bb8e6-5f9c-5d38-979b-9ce16f82d34b}" lat="14.723187589" lon="-17.495294966" alt="39.803" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="165.22220" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasB 21" instanceId="{612134da-e071-5a79-b649-0880e0273231}" lat="14.723138581" lon="-17.495266510" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.66038" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 22" instanceId="{11f5c3d0-53b3-539a-86a7-760da1071152}" lat="14.723136096" lon="-17.495275535" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.86660" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 22 business" instanceId="{39475d02-dcab-5fe7-bf13-1b09cf52bbaf}" lat="14.723136096" lon="-17.495275535" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.86660" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 23" instanceId="{cd8476b5-9f79-58db-8797-668667186b16}" lat="14.723133611" lon="-17.495284559" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.61708" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 23 welcome" instanceId="{30ad965d-7c7c-5b7b-96a9-8e687ae53339}" lat="14.723133611" lon="-17.495284559" alt="41.461" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.61708" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsBasB 24" instanceId="{650f44da-4b6b-53f8-9d20-f4cfd8673c7e}" lat="14.723052570" lon="-17.495244724" alt="44.543" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="339.24090" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 25" instanceId="{a12080aa-c7d6-5120-a4f3-6debee0f469a}" lat="14.723010587" lon="-17.495221589" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.83268" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 25 business" instanceId="{cf493831-b06f-5b8b-bcef-3f7e7cae65b2}" lat="14.723010587" lon="-17.495221589" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.83268" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsBasB 26" instanceId="{7f1f9272-ddb1-5cbc-994f-25b070bddbae}" lat="14.723008103" lon="-17.495230613" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.74722" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsBasB 26 welcome" instanceId="{7b3ec517-f5b4-5add-a855-009f36755516}" lat="14.723008103" lon="-17.495230613" alt="46.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="174.74722" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 27" instanceId="{f81d314f-fb6b-5607-a217-7032db3f2265}" lat="14.722960760" lon="-17.495180138" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.00290" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 27 business" instanceId="{9e804e58-a27e-52ec-8ba9-243bff5eb33a}" lat="14.722960760" lon="-17.495180138" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.00290" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreA 28" instanceId="{329eb425-cc3b-5521-8dd1-487873feae64}" lat="14.722963245" lon="-17.495171114" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.14569" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 29" instanceId="{fbae7080-9871-5b09-b4af-ccfb09c993e2}" lat="14.722965729" lon="-17.495162089" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.94910" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 29 waiting" instanceId="{80591651-e366-5325-b3fd-5e8f9542c70e}" lat="14.722965729" lon="-17.495162089" alt="48.335" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.94910" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 30" instanceId="{120e3707-194e-5eb5-91cb-bbf78cac5300}" lat="14.722914237" lon="-17.495141563" alt="50.647" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 30 business" instanceId="{9e5d8b52-7b56-519d-a916-42af1b8a72bb}" lat="14.722914237" lon="-17.495141563" alt="50.647" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreA 31" instanceId="{565eab5f-1040-5fea-9de4-dccef1d6b3ea}" lat="14.722853744" lon="-17.495138853" alt="52.483" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.05179" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 32" instanceId="{b1a163c2-f0cc-5e92-83c9-7493aa73179a}" lat="14.722856229" lon="-17.495129828" alt="52.483" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.53809" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 32 waiting" instanceId="{572f283a-2966-549e-9328-f39b79a6144d}" lat="14.722856229" lon="-17.495129828" alt="52.483" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.53809" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 33" instanceId="{28baa50b-db77-5c8e-956e-35a8e9dc73cc}" lat="14.722822560" lon="-17.495124391" alt="53.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="347.73689" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 33 business" instanceId="{033f67fd-bd53-5747-b186-aba838506174}" lat="14.722822560" lon="-17.495124391" alt="53.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="347.73689" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreA 34" instanceId="{4f3aed45-95c7-5873-a182-17e3c5799c1e}" lat="14.722825045" lon="-17.495115366" alt="53.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="334.39827" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 35" instanceId="{585981e3-da88-51be-b8f7-6989db103c6f}" lat="14.722754811" lon="-17.495100140" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.64742" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 35 waiting" instanceId="{482359ee-67ad-57a2-bcf3-c3e640121bd7}" lat="14.722754811" lon="-17.495100140" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.64742" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 36" instanceId="{073debc3-59be-5d28-a993-0d5352da1159}" lat="14.722757296" lon="-17.495091115" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.86014" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 36 business" instanceId="{24334193-cd15-5f7e-a352-ab06ff0d036f}" lat="14.722757296" lon="-17.495091115" alt="56.275" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.86014" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreA 37" instanceId="{8e88d49c-3310-52b9-9539-6275c5489b9a}" lat="14.722711472" lon="-17.495081929" alt="58.231" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.38094" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 38" instanceId="{03b32308-9b02-502d-b09f-e5d68d0f3634}" lat="14.722690495" lon="-17.495078293" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.04962" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 38 waiting" instanceId="{f83c7b98-0c16-5dd8-b8c3-ad3b264ff1d9}" lat="14.722690495" lon="-17.495078293" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.04962" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreA 39" instanceId="{8386f1ec-e446-52c0-aa53-021bccc6f4dc}" lat="14.722692980" lon="-17.495069268" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.87367" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreA 39 business" instanceId="{2bc17687-3edc-55e9-b4d3-b7b13d01fa3a}" lat="14.722692980" lon="-17.495069268" alt="59.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.87367" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 40" instanceId="{219c151b-f7bb-55c8-b8af-b2dd9576b8fd}" lat="14.722921994" lon="-17.495209184" alt="49.580" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.70798" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 40 chat" instanceId="{6b56adb0-f12d-5b18-8643-60b099bc01e5}" lat="14.722921994" lon="-17.495209184" alt="49.580" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.70798" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreB 41" instanceId="{4658ae12-1710-5fd8-82c7-15783038ec71}" lat="14.722919509" lon="-17.495218209" alt="49.580" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="155.91604" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 42" instanceId="{78aa81c6-dff9-5bee-b188-6da406706e57}" lat="14.722879410" lon="-17.495188230" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.02300" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 42 tourist" instanceId="{6fb7aadc-af1b-5984-af26-bdd28d3b86ac}" lat="14.722879410" lon="-17.495188230" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="160.02300" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 43" instanceId="{75585640-ebfc-5f7e-974a-4f161dd0ab23}" lat="14.722876926" lon="-17.495197255" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.67974" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 43 chat" instanceId="{95404ff4-f8cb-5732-9cd9-d5e551ca0a46}" lat="14.722876926" lon="-17.495197255" alt="51.536" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="157.67974" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreB 44" instanceId="{ab53a6f5-5e1a-5fd6-af55-214936bc5ecd}" lat="14.722787571" lon="-17.495155682" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.33918" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 45" instanceId="{78b1ba47-55a7-59cd-9bda-81e06dd29be0}" lat="14.722785087" lon="-17.495164707" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.07627" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 45 tourist" instanceId="{96a1f33e-9e05-5b0c-a4bf-96a47902bea6}" lat="14.722785087" lon="-17.495164707" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="162.07627" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 46" instanceId="{2164516a-2a41-5f1f-9b47-96f742b0c8e1}" lat="14.722782602" lon="-17.495173731" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="169.52701" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 46 chat" instanceId="{2777c814-76b4-5d24-9a7f-73ad985a1ac3}" lat="14.722782602" lon="-17.495173731" alt="54.972" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="169.52701" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsCentreB 47" instanceId="{e252658c-3015-5c5c-89c3-d86085e9b58d}" lat="14.722722122" lon="-17.495139044" alt="57.165" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.87645" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsCentreB 48" instanceId="{82c1217e-d35e-5e91-b516-64e5cfdcc764}" lat="14.722719637" lon="-17.495148069" alt="57.165" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.69254" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsCentreB 48 tourist" instanceId="{26584c7c-b7fd-51e0-94e2-8317cf9c2026}" lat="14.722719637" lon="-17.495148069" alt="57.165" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="158.69254" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 49" instanceId="{fc7c02b1-e663-5bf6-b3ad-da70455397fd}" lat="14.722634665" lon="-17.495122510" alt="60.246" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="348.12647" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 49 waiting" instanceId="{bfa9d981-9932-5ba2-90a1-48768c2ff608}" lat="14.722634665" lon="-17.495122510" alt="60.246" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="348.12647" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautB 50" instanceId="{c6b982b3-dd70-5def-872f-0a77c311d9b8}" lat="14.722584327" lon="-17.495097791" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.44671" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 51" instanceId="{0c8af755-ca6b-56b3-8e1b-55904703d2ec}" lat="14.722581843" lon="-17.495106816" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="340.40938" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 51 welcome" instanceId="{573372b2-f24e-5b5f-9907-b4857064f8bc}" lat="14.722581843" lon="-17.495106816" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="340.40938" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 52" instanceId="{3fedc2a8-6cb7-5256-9f4f-43cdc26774aa}" lat="14.722579358" lon="-17.495115840" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="342.72668" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 52 waiting" instanceId="{4e476003-479f-5eb4-b059-3ab79f7c8898}" lat="14.722579358" lon="-17.495115840" alt="62.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="342.72668" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautB 53" instanceId="{61be9c7d-5107-5fae-bea7-0e1800dc1a75}" lat="14.722495032" lon="-17.495071969" alt="65.816" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="335.04634" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 54" instanceId="{96d964d7-2816-54c7-97c9-00839e0e69d6}" lat="14.722492547" lon="-17.495080994" alt="65.816" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.04723" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 54 welcome" instanceId="{d2f7442a-19a1-59d2-9641-d1e9108104f0}" lat="14.722492547" lon="-17.495080994" alt="65.816" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.04723" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 55" instanceId="{2082e9a6-6133-59e5-b1d2-1a2fd0c4a51c}" lat="14.722420784" lon="-17.495055356" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.26405" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 55 waiting" instanceId="{eeb44384-93cc-564d-af74-2d52ca309b6b}" lat="14.722420784" lon="-17.495055356" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="338.26405" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautB 56" instanceId="{76fedd8c-757c-5649-904d-f109b13152c2}" lat="14.722418300" lon="-17.495064381" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="348.65058" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautB 57" instanceId="{2198c0e5-8651-559c-a65f-b5c4b6ce353b}" lat="14.722415815" lon="-17.495073405" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="339.82168" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautB 57 welcome" instanceId="{6e6de684-2d06-50c5-8faa-5983072c456b}" lat="14.722415815" lon="-17.495073405" alt="68.364" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="339.82168" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 58" instanceId="{d9c6ebdb-dd2c-56fd-a387-42127338fa69}" lat="14.722622601" lon="-17.495070534" alt="61.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.86347" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 58 chat" instanceId="{55b7dbd5-c8b1-57a0-a623-c81641077d19}" lat="14.722622601" lon="-17.495070534" alt="61.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.86347" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautA 59" instanceId="{e4cad4fb-c46f-58f8-8ab1-e28a26f72526}" lat="14.722625086" lon="-17.495061509" alt="61.313" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.76472" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 60" instanceId="{4a0b3701-66c7-5e6b-9cae-6dd324ef2877}" lat="14.722567655" lon="-17.495062553" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.76523" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 60 tourist" instanceId="{605099bf-aa1d-5349-97ae-ee3fb8a49034}" lat="14.722567655" lon="-17.495062553" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="168.76523" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 61" instanceId="{a9ccb984-232d-5808-954b-4b6aa7ea3c48}" lat="14.722570139" lon="-17.495053529" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="170.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 61 chat" instanceId="{4a24a13a-3a0e-5861-92ef-e904b0f8569a}" lat="14.722570139" lon="-17.495053529" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="170.77186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautA 62" instanceId="{47bef738-c9cf-5262-ac69-63e995c07511}" lat="14.722572624" lon="-17.495044504" alt="63.624" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="171.03049" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 63" instanceId="{a816acc9-dc3d-57d1-9db6-7c231c40823b}" lat="14.722523535" lon="-17.495048269" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.28393" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 63 tourist" instanceId="{9c4c5b30-7a0c-537a-895f-2a1556cdaa55}" lat="14.722523535" lon="-17.495048269" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.28393" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 64" instanceId="{c52545cd-1bcb-5d91-ae7d-e36cd09b5d6c}" lat="14.722526020" lon="-17.495039244" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.63960" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 64 chat" instanceId="{b88692f6-0d65-546a-a05a-bd7c50dd596a}" lat="14.722526020" lon="-17.495039244" alt="64.927" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.63960" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar GradinsHautA 65" instanceId="{8d4d6813-bc8f-5d7c-8930-513f6b8126fc}" lat="14.722469738" lon="-17.495036113" alt="67.239" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.24668" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar GradinsHautA 66" instanceId="{c601157a-487e-5ce0-aee6-b4d5685fc217}" lat="14.722472223" lon="-17.495027088" alt="67.239" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.96749" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{cfc4ba8c-f922-4c97-8c5d-18d7abd3b0ee}" scale="1" />
+  <SceneryObject displayName="Dakar GradinsHautA 66 tourist" instanceId="{c2b5d44e-a7a1-5c33-a508-bbde5376d3ab}" lat="14.722472223" lon="-17.495027088" alt="67.239" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="164.96749" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 67" instanceId="{abcb6fd9-bc8f-5ca2-bf7b-e65636d977af}" lat="14.723251047" lon="-17.495622603" alt="35.915" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="222.23516" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 67 waiting" instanceId="{8728559f-4089-5760-b7ca-7206c8a89d8b}" lat="14.723252278" lon="-17.495618116" alt="35.915" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="223.77586" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 68" instanceId="{2e8df718-1ac1-569e-a32f-84d9ff300530}" lat="14.723242662" lon="-17.495644871" alt="35.948" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="213.11209" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 67 chat" instanceId="{9b300262-4105-59f5-bc35-a62151dd0199}" lat="14.723250389" lon="-17.495627353" alt="35.906" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="220.15376" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 69" instanceId="{40ec662d-be09-5c7e-b13f-ea3a4ded2a1e}" lat="14.723240202" lon="-17.495668475" alt="35.889" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="193.78986" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 68 welcome" instanceId="{d8229a96-1af0-5821-8df5-3e221d1a8012}" lat="14.723242739" lon="-17.495640164" alt="35.966" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="216.29621" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 70" instanceId="{9e80febc-ee42-5ed8-9197-91a20d263c5a}" lat="14.723229938" lon="-17.495689039" alt="35.966" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="170.43874" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 68 tourist" instanceId="{0efcbc6c-b3f1-5679-874f-de763eb5dcdb}" lat="14.723240369" lon="-17.495649203" alt="35.964" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="210.98781" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 71" instanceId="{b40d7fae-066c-5855-819f-61b25d0de5f7}" lat="14.723227426" lon="-17.495711469" alt="35.903" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="143.93881" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 69 tourist" instanceId="{1cb577c7-383e-58e9-94bd-b6d1c9c83fcf}" lat="14.723241082" lon="-17.495663377" alt="35.897" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="198.48388" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 72" instanceId="{90abf4e0-3d82-5b05-b40e-22101ad2bb22}" lat="14.723275044" lon="-17.495603329" alt="35.651" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="221.12807" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 69 business" instanceId="{bab044d7-349e-5277-a64e-f42cc91c1f8c}" lat="14.723241008" lon="-17.495673382" alt="35.858" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="188.65383" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 73" instanceId="{8880ba0d-be0a-5c33-a0ac-ac2407a8d03a}" lat="14.723269016" lon="-17.495639213" alt="35.586" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="206.95796" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 70 tourist" instanceId="{bf2a8428-05a6-58bc-8578-4dd38fdeb955}" lat="14.723231940" lon="-17.495684863" alt="35.953" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="176.05186" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 74" instanceId="{02dbcc2e-4707-5152-831b-c3d06a33999d}" lat="14.723264492" lon="-17.495661445" alt="35.562" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.40767" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 70 welcome" instanceId="{e9d5d44f-47fb-59f9-a807-95e496ccc4d8}" lat="14.723227470" lon="-17.495693721" alt="35.983" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.64982" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 75" instanceId="{d8651653-e387-5bc7-a1bf-869930eff526}" lat="14.723254893" lon="-17.495684711" alt="35.618" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="177.52291" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 71 tourist" instanceId="{65f55d7f-6342-5a14-9b2e-eb45ac1f9520}" lat="14.723229381" lon="-17.495707211" alt="35.892" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="149.26090" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 76" instanceId="{08637d95-ed11-58d9-a382-9b73ac17bdde}" lat="14.723251048" lon="-17.495710615" alt="35.561" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.07517" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 71 welcome" instanceId="{104b21ee-049a-5cac-87bc-9a2dc0828c50}" lat="14.723226137" lon="-17.495716305" alt="35.902" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="138.81712" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 77" instanceId="{87145b60-d42a-5a24-a52f-7ba8a33287f2}" lat="14.723291859" lon="-17.495624815" alt="35.310" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="207.99498" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 72 lookout" instanceId="{c98ea117-2098-50f4-b58b-a3a392174a64}" lat="14.723275188" lon="-17.495598643" alt="35.668" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="222.73469" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 78" instanceId="{f5972a29-9629-5bf0-a5b2-4532142ac062}" lat="14.723289739" lon="-17.495650254" alt="35.238" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.70255" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 72 welcome" instanceId="{dd01252f-05ac-512a-b081-8a924f5bfbba}" lat="14.723273761" lon="-17.495608274" alt="35.641" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="219.70418" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 79" instanceId="{a1001f86-a78c-5dff-b833-264c2b190788}" lat="14.723279474" lon="-17.495675257" alt="35.288" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="183.92155" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 73 waiting" instanceId="{13fdde40-293a-5479-bfee-a0b72c60abe9}" lat="14.723269843" lon="-17.495634244" alt="35.594" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="209.35052" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 80" instanceId="{55b1d265-957e-5dd9-914c-ca82f67d52e6}" lat="14.723272530" lon="-17.495702865" alt="35.287" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.37026" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 73 tourist" instanceId="{351ecb1b-a69c-5d86-aeb5-fa37d06c47c2}" lat="14.723267380" lon="-17.495644258" alt="35.589" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="204.58135" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 81" instanceId="{640a9f13-422c-5e4c-a81b-617b5c7eb3c1}" lat="14.723267189" lon="-17.495726018" alt="35.263" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="151.53676" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 74 welcome" instanceId="{24c1594c-04ca-53a2-af8f-be17cf81274b}" lat="14.723264946" lon="-17.495656647" alt="35.575" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="197.52695" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 82" instanceId="{f3a60035-16e0-53ac-a6b7-fc2b9b7da8ce}" lat="14.723314342" lon="-17.495620251" alt="34.999" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="205.28167" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 74 business" instanceId="{47794b3d-2573-5f85-899d-b956ae6f4b49}" lat="14.723263536" lon="-17.495666375" alt="35.557" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="191.13840" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 83" instanceId="{36029493-4ce6-5470-9a07-066816e251d3}" lat="14.723310702" lon="-17.495643705" alt="34.958" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.73829" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 75 welcome" instanceId="{286fa8ce-7ff6-52ed-9b0e-e37f7ba23aff}" lat="14.723257424" lon="-17.495679938" alt="35.591" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="181.42696" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 84" instanceId="{11509046-8595-5693-8b5c-420962f70d95}" lat="14.723301381" lon="-17.495668692" alt="34.994" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="186.36386" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 75 waiting" instanceId="{c0b991ac-01e6-507b-8262-fb5e03a2c8e1}" lat="14.723255196" lon="-17.495690000" alt="35.592" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="173.19666" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Supporters 85" instanceId="{d857e4a9-b948-5cf1-9e22-e43fd82d1561}" lat="14.723289523" lon="-17.495721314" alt="34.956" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.27775" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 76 waiting" instanceId="{89c09850-a057-5e60-bf88-ce21021f13b3}" lat="14.723251152" lon="-17.495705690" alt="35.579" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.82466" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet groupe 86" instanceId="{7e572a1d-a035-54f7-9b8e-646991dda2f5}" lat="14.722319908" lon="-17.494946669" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="204.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Supporters 76 chat" instanceId="{433cfbcb-1b63-5f3c-b43f-ad9faf5f9bf2}" lat="14.723249165" lon="-17.495714765" alt="35.572" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="152.39310" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 77 tourist" instanceId="{05bcdb8a-be11-548b-bb8c-92f30e00b476}" lat="14.723291971" lon="-17.495619467" alt="35.330" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="210.15311" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 77 waiting" instanceId="{6683e514-d079-5e50-a55b-ef4270bbb624}" lat="14.723290115" lon="-17.495628985" alt="35.319" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="206.61211" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 78 waiting" instanceId="{02fd77dc-9acd-5467-8dfe-b40a0faf43ed}" lat="14.723291028" lon="-17.495645628" alt="35.238" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="198.77223" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 78 chat" instanceId="{784a7a76-c871-58e3-b369-cf5123384b6c}" lat="14.723287918" lon="-17.495655041" alt="35.246" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.52263" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 79 chat" instanceId="{d613519b-0cda-59a4-9077-38067c0706d5}" lat="14.723281090" lon="-17.495670665" alt="35.283" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="186.57140" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 79 lookout" instanceId="{8d836613-5771-55d8-8252-5a0e0d8f2981}" lat="14.723277532" lon="-17.495680130" alt="35.297" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="180.98858" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 80 tourist" instanceId="{b0e2e52c-d4d4-5dab-94e0-18a84ffbf32f}" lat="14.723275568" lon="-17.495698827" alt="35.259" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="169.27639" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 80 business" instanceId="{dd90c01e-3760-5501-a8d0-35d7cc5ec1d5}" lat="14.723271205" lon="-17.495707381" alt="35.288" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.35703" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 81 welcome" instanceId="{66053910-bf43-52a6-913c-bdf204a9393d}" lat="14.723266839" lon="-17.495720730" alt="35.290" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="154.38085" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 81 lookout" instanceId="{da3c63df-bd24-5dae-8c44-ec9f77b7d8ff}" lat="14.723266166" lon="-17.495730997" alt="35.258" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="148.57809" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a2a9851c-661e-5dda-9eab-a3649902b6b3}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 82 welcome" instanceId="{cb69446d-6089-5f98-ac8a-b74d77eea377}" lat="14.723316153" lon="-17.495615873" alt="35.000" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="206.51075" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 82 business" instanceId="{70e65a62-55a9-520d-a872-42869f24dbbd}" lat="14.723312919" lon="-17.495625114" alt="35.001" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="203.74418" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 83 chat" instanceId="{41cb8584-31b6-5794-a1ea-fcad804acafe}" lat="14.723310427" lon="-17.495638403" alt="34.984" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="198.95536" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 83 tourist" instanceId="{f2cf4f7e-ae4b-5322-b93d-6f435e5c901b}" lat="14.723309626" lon="-17.495648539" alt="34.955" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.83253" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 84 tourist" instanceId="{52c18bba-e8ff-55d1-95e3-9dcf9cb12b8b}" lat="14.723303227" lon="-17.495664213" alt="34.985" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="188.38942" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 84 welcome" instanceId="{115733d7-b712-5558-9c16-d668afcfadbd}" lat="14.723299597" lon="-17.495673088" alt="35.002" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="184.29380" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 85 welcome" instanceId="{538696f4-4fcc-5610-bf1c-53440c044e02}" lat="14.723289185" lon="-17.495715953" alt="34.982" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="161.83165" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{bd3452a8-9584-5427-bd78-b78ea6c2a91a}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Supporters 85 waiting" instanceId="{401c5611-4618-5a6a-be44-a6b68232d1ec}" lat="14.723287794" lon="-17.495725542" alt="34.964" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="156.92870" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 86 business" instanceId="{3b309f17-6541-5dbb-82b1-4871f41a8395}" lat="14.722321409" lon="-17.494941218" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="254.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 86 waiting" instanceId="{8e5d4f9f-57fb-5cfc-a366-d91f0b46c155}" lat="14.722318407" lon="-17.494952119" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="74.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet groupe 87" instanceId="{50bbb6b7-5ee7-5255-a0a3-101c55df9e36}" lat="14.722326065" lon="-17.494975479" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="272.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet groupe 88" instanceId="{bc8183e9-e924-5892-8356-3d3a40c05399}" lat="14.722276113" lon="-17.495054569" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="196.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet groupe 88 business" instanceId="{65b1013b-27c0-5d45-bbae-e2f411a37cdb}" lat="14.722277614" lon="-17.495049118" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="254.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet groupe 89" instanceId="{df125f9f-efdf-5cbb-a6a7-ee02a673cca8}" lat="14.722256575" lon="-17.495084596" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="309.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet groupe 88 tourist" instanceId="{d74db8e6-c11c-516a-bb7b-716f74f0fee8}" lat="14.722274612" lon="-17.495060019" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="74.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{c98874b0-fe30-5d55-b710-8d0ed29817e1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet groupe 90" instanceId="{48f3d4e0-3933-5d3d-b5dc-6796298acce4}" lat="14.722165026" lon="-17.494772341" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="268.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet groupe 89 waiting" instanceId="{6d739c57-c956-5285-9e0d-b139c2f38f89}" lat="14.722258076" lon="-17.495079146" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="254.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 89 business" instanceId="{c24b4f28-9cc4-513f-b745-e3947c01052c}" lat="14.722255074" lon="-17.495090047" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="74.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 90 waiting" instanceId="{08fcdd4b-d14a-5b18-81ef-36b04d2ddc3e}" lat="14.722166527" lon="-17.494766890" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="254.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet groupe 90 business" instanceId="{748643c8-b088-5407-a762-f53b5e4707e4}" lat="14.722163525" lon="-17.494777791" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="74.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{f2648cd3-f261-50b2-aecd-afc410edbb86}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet groupe 91" instanceId="{b709d45f-83b9-5e02-9de0-99424bef344a}" lat="14.722132913" lon="-17.495127788" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="247.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet groupe 92" instanceId="{268cd09b-7560-5983-8705-2ae934f71f0e}" lat="14.722081506" lon="-17.495123463" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="175.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{5c58fe46-6b3b-4090-ba55-b649e51492a2}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet groupe 92 chat" instanceId="{8e56a250-8edf-55ab-ad3e-9b061e2c6f78}" lat="14.722083007" lon="-17.495118012" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="254.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{de8c0c43-deff-59d2-aa0b-779ea9b70ac1}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 93" instanceId="{790f79ab-9210-576d-b402-9e122bff4a97}" lat="14.722135972" lon="-17.494747272" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="272.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet groupe 92 waiting" instanceId="{a5394db5-6e85-54ac-9eae-bf1fffc0d7e2}" lat="14.722080006" lon="-17.495128913" alt="71.758" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="74.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{6dbdaaf9-8b77-52e7-8dcd-00e3b5f0976b}" scale="1" />
+  </SceneryObject>
+  <SceneryObject displayName="Dakar Sommet banc 93 sitwatch" instanceId="{1366d94f-17d5-5250-a11f-a04ee47737f9}" lat="14.722135972" lon="-17.494747272" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="272.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet banc 94" instanceId="{15f4d381-ef3c-51f7-a7ae-bf4719672656}" lat="14.722073784" lon="-17.494759930" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="290.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 95" instanceId="{b68f0b05-132c-5e70-af58-260d7139e258}" lat="14.722007646" lon="-17.494801093" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="312.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 95 sitrest" instanceId="{f41489f8-06a4-5eeb-be8f-c8173a725810}" lat="14.722007646" lon="-17.494801093" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="312.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 96" instanceId="{446f71a5-dfe9-5769-a167-5aa91c1c09b4}" lat="14.721942176" lon="-17.494934288" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="354.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 96 sitrest" instanceId="{ac41cb7e-03bb-5b9a-bf80-299281af5cc8}" lat="14.721942176" lon="-17.494934288" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="354.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet banc 97" instanceId="{c0db7c79-9d04-5017-9a23-0284167b9340}" lat="14.721946499" lon="-17.495002867" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="13.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 98" instanceId="{1a89e2c1-8ad5-55c5-8137-a79ced307aee}" lat="14.722022405" lon="-17.495122024" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="53.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 98 sitphone" instanceId="{16cd17bc-4f1c-5885-b476-6c32c4d31368}" lat="14.722022405" lon="-17.495122024" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="53.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 99" instanceId="{555c36ff-d3eb-5692-8a95-8b371afb9c33}" lat="14.722085221" lon="-17.495154618" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="73.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 99 sitphone" instanceId="{8b82a82b-395a-5ab4-924c-c1a4cefc5c2e}" lat="14.722085221" lon="-17.495154618" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="73.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet banc 100" instanceId="{de9bdfda-455f-5884-8c3b-ff25ed598906}" lat="14.722151566" lon="-17.495163344" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="92.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 101" instanceId="{5c2afb3e-c7f3-5bb6-a467-59364a8d19ba}" lat="14.722217062" lon="-17.495149402" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="111.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 101 sitwatch" instanceId="{efa7150c-3f13-520e-8da3-e69cffb50208}" lat="14.722217062" lon="-17.495149402" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="111.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Sommet banc 102" instanceId="{cee71765-f39a-52fc-8713-687101807d6a}" lat="14.722274571" lon="-17.495114310" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="130.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Sommet banc 102 sitwatch" instanceId="{fcf3731e-1137-5d62-bed7-dad4fb176cd8}" lat="14.722274571" lon="-17.495114310" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="130.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Sommet banc 103" instanceId="{aab4105b-e02e-55b1-a9e2-3448f4a0c2d3}" lat="14.722344323" lon="-17.494925595" alt="71.774" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="188.20527" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 104" instanceId="{8889149c-4b7c-5fc8-b184-78d4459ce391}" lat="14.723758416" lon="-17.495075562" alt="32.361" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="148.54675" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 104 sitrest" instanceId="{9d0eda20-0c6f-5a38-911e-4d8c2615142d}" lat="14.723758416" lon="-17.495075562" alt="32.361" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="148.54675" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Baobabs banc 105" instanceId="{8fdff021-ba30-5319-9404-24f111d1c67d}" lat="14.723710050" lon="-17.495187547" alt="32.762" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="159.61262" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 106" instanceId="{ae2abcb0-651d-5ca4-b6e1-5b4064fb467e}" lat="14.723691120" lon="-17.495245893" alt="32.947" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.81968" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 106 sitphone" instanceId="{4ec80da1-680e-5b53-8b6e-4a7349e0d28c}" lat="14.723691120" lon="-17.495245893" alt="32.947" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.81968" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 107" instanceId="{b3dbb718-505f-58cc-b2d4-8858252c4343}" lat="14.723660828" lon="-17.495363803" alt="33.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.06503" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 107 sitphone" instanceId="{c826f772-75bc-50bb-84c6-1cfefb493b51}" lat="14.723660828" lon="-17.495363803" alt="33.121" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="166.06503" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Baobabs banc 108" instanceId="{59e1ec48-ed32-5e31-8f44-ffc55d9a31d1}" lat="14.723647074" lon="-17.495423425" alt="33.117" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="167.99955" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 109" instanceId="{5f3ab193-0a79-5f59-9245-b5544b24668f}" lat="14.723630498" lon="-17.495544594" alt="33.197" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="181.27419" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 109 sitwatch" instanceId="{032be821-a40a-5347-84de-151286f1d00c}" lat="14.723630498" lon="-17.495544594" alt="33.197" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="181.27419" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 110" instanceId="{fad3b512-f37a-5ace-9b1e-ec49fe843b5d}" lat="14.723643482" lon="-17.495605638" alt="33.292" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="199.15054" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 110 sitwatch" instanceId="{f02d7d27-8e3c-573e-ae2f-f85dbd0a4b64}" lat="14.723643482" lon="-17.495605638" alt="33.292" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="199.15054" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{8213d6f1-3486-511f-8f40-c6993ea2d17c}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Baobabs banc 111" instanceId="{c42be687-fad3-53fc-89ba-c23af65c8bcf}" lat="14.723684728" lon="-17.495722518" alt="33.431" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="202.10470" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 112" instanceId="{7ae99002-33b4-5dfb-be7e-711861ad78ac}" lat="14.723704301" lon="-17.495779061" alt="33.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.88920" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 112 sitrest" instanceId="{32b9b6d5-3bed-5d10-b737-36ee8faacbad}" lat="14.723704301" lon="-17.495779061" alt="33.499" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="194.88920" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 113" instanceId="{1c8cbb01-7bae-5395-9264-7c90ad0d816a}" lat="14.723714112" lon="-17.495895787" alt="33.722" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.82437" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 113 sitrest" instanceId="{edd688f3-2b15-5187-8c8c-0b2ca35c14cb}" lat="14.723714112" lon="-17.495895787" alt="33.722" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="163.82437" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Baobabs banc 114" instanceId="{4e45dfb5-5419-5530-91bf-1fea5c91377a}" lat="14.723693236" lon="-17.495951057" alt="33.896" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="152.12231" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 115" instanceId="{329ab23f-e7ae-5152-a222-105f3df20e72}" lat="14.723608611" lon="-17.496029396" alt="34.316" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="116.15769" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{7f27646d-6417-43df-81c7-dbe593e5dab3}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 115 sitphone" instanceId="{a31a6e15-6794-5dff-acda-00f2421577af}" lat="14.723608611" lon="-17.496029396" alt="34.316" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="116.15769" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
-  <SceneryObject displayName="Dakar Baobabs banc 116" instanceId="{dd19d29c-8e23-5b5f-9a85-19ef3e5e8913}" lat="14.723554386" lon="-17.496048666" alt="34.470" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="103.58634" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
-    <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />
+  <SceneryObject displayName="Dakar Baobabs banc 116 sitphone" instanceId="{1d43ade9-02f3-5f3d-9d6d-370f91acf03a}" lat="14.723554386" lon="-17.496048666" alt="34.470" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="103.58634" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
+    <NoCrash />
+    <LibraryObject name="{4ef68b08-a1ee-5928-8d8f-2c409382e215}" scale="1" />
   </SceneryObject>
   <SceneryObject displayName="Dakar Baobabs banc 117" instanceId="{acadeaa5-3f3d-5408-a2f5-5164f61c9ec7}" lat="14.723440235" lon="-17.496046582" alt="34.626" altitudeIsAgl="FALSE" snapToGround="FALSE" snapToNormal="FALSE" heading="80.05432" pitch="0" bank="0" imageComplexity="VERY_SPARSE">
     <SimPropContainer guid="{6e1caab5-aebc-43b8-9a17-9511d950c319}" scale="1" />

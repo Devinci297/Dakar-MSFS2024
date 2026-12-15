@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{f2648cd3-f261-50b2-aecd-afc410edbb86}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestBusiness_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestBusiness_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestBusiness_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestBusiness" guid="{669ce56c-2ebc-5b57-bfee-bf264c50c274}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>

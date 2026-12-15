@@ -1,5 +1,5 @@
 Monument de la Renaissance africaine | Ouakam, Dakar
-Devinci | MSFS 2024 | Version 1.17.1
+Devinci | MSFS 2024 | Version 1.17.2
 Based on the user's photos and the revised first Tripo sculpture.
 Meva tower, summit facilities and furniture interpreted from user-supplied street and aerial views.
 Posed legs adapted from MakeHuman (CC0). https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md
@@ -11,6 +11,7 @@ https://www.pharedesmamelles.sn/contentboxes/musee-histoire-section-3-text/
 Photographic reference https://www.deutsche-leuchtfeuer.de/ausland/phare-des-mamelles.html
 Map location https://www.openstreetmap.org/node/323150651
 Entrance and opposite wall based on user-supplied 2014 views. Original lettering atlas. Restaurant sign, planters and bridge murals interpreted from reference images. Native passenger containers based on GOBD placement references.
+Animated visitors from Devinci FS Airport Studio, based on MPFB / MakeHuman.
 Road and parking materials generated specifically for Dakar.
 Road and hillside fit derived from local MSFS 2024 SimConnect samples.
 Contains modified Copernicus DEM data. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModelInfo guid="{a3b6cd50-4f08-5b10-982e-22c2675a1613}" version="1.1">
+  <LODS>
+    <LOD minSize="14" ModelFile="DkrGuestSitrest_LOD0.gltf" />
+    <LOD minSize="4" ModelFile="DkrGuestSitrest_LOD1.gltf" />
+    <LOD minSize="0" ModelFile="DkrGuestSitrest_LOD2.gltf" />
+  </LODS>
+  <Animation name="DkrGuestSitrest" guid="{0318a7ee-9042-5f20-b79f-387a31d4452a}" type="Standard" typeParam="AutoPlay,Random" />
+</ModelInfo>
